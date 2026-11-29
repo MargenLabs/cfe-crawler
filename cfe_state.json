@@ -6,7 +6,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MC DISTRIBUIDORA ELECTRICA SA DE CV,",
     "monto_adjudicado": "$371,200.00",
-    "ultima_lectura": "2026-11-28T14:25:02.330280-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.718834-08:00"
   },
   "CFE-0614-CSAAA-0014-2025": {
     "numero": "CFE-0614-CSAAA-0014-2025",
@@ -15,7 +15,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CARFOX INDUSTRIAL SA DE CV,LAUKA MEXICANA SA DE CV,",
     "monto_adjudicado": "$133,648.90",
-    "ultima_lectura": "2026-11-28T14:25:02.439795-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.790765-08:00"
   },
   "CFE-0101-CSAAA-0008-2025": {
     "numero": "CFE-0101-CSAAA-0008-2025",
@@ -24,7 +24,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ADRIAN ALFREDO AYALA MARTINEZ,AGUSTIN PEREZ LLAMAS,ALAN ENRIQUE AYALA MARTINEZ,",
     "monto_adjudicado": "$3,526,714.00",
-    "ultima_lectura": "2026-11-28T14:25:02.487029-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.849426-08:00"
   },
   "CFE-0301-CSAAA-0007-2025": {
     "numero": "CFE-0301-CSAAA-0007-2025",
@@ -33,7 +33,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:02.530237-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.888566-08:00"
   },
   "CFE-0614-CSAAA-0013-2025": {
     "numero": "CFE-0614-CSAAA-0013-2025",
@@ -42,7 +42,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "LIDIA RAMIREZ ZENTENO,PROOIL DE MEXICO SA DE CV,SISTEMAS INTELIGENTES DE SUPRECION SA DE CV,",
     "monto_adjudicado": "$2,044,378.67",
-    "ultima_lectura": "2026-11-28T14:25:02.571203-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.925703-08:00"
   },
   "CFE-0201-CSSAN-0004-2025": {
     "numero": "CFE-0201-CSSAN-0004-2025",
@@ -51,7 +51,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCCIONES SUMINISTROS Y MANTENIMIENTOS RG SA DE CV,NODO INGENIERIA SA DE CV,",
     "monto_adjudicado": "$762,400.00",
-    "ultima_lectura": "2026-11-28T14:25:02.610807-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.961579-08:00"
   },
   "CFE-0614-CSAAA-0012-2025": {
     "numero": "CFE-0614-CSAAA-0012-2025",
@@ -60,7 +60,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INTEGRADORA DE SERVICIOS Y ADQUISICIONES DE MEXICO SA DE CV,PROCESS FACTOR MEXICO SA DE CV,",
     "monto_adjudicado": "$201,641.60",
-    "ultima_lectura": "2026-11-28T14:25:02.651523-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.000917-08:00"
   },
   "CFE-0101-CACON-0032-2025": {
     "numero": "CFE-0101-CACON-0032-2025",
@@ -69,7 +69,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SIE2004136L1/HIN151117MG3 - STEAMTECH INGENIERIA Y EFICIENCIA S DE RL DE CV,",
     "monto_adjudicado": "$724,139.46",
-    "ultima_lectura": "2026-11-28T14:25:02.690319-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.036678-08:00"
   },
   "CFE-0101-CACON-0031-2025": {
     "numero": "CFE-0101-CACON-0031-2025",
@@ -78,7 +78,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:02.729682-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.073141-08:00"
   },
   "CFE-0604-CSAAN-0013-2025": {
     "numero": "CFE-0604-CSAAN-0013-2025",
@@ -87,7 +87,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "BALAFF SA DE CV,COMERCIALIZADORA DE SERVICIOS INDUSTRIALES Y SUMINISTROS FH SA D,TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,MARCELA CABRERA GARCIA,",
     "monto_adjudicado": "$846,546.00",
-    "ultima_lectura": "2026-11-28T14:25:02.779561-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.109050-08:00"
   },
   "CFE-0301-CSSAN-0023-2025": {
     "numero": "CFE-0301-CSSAN-0023-2025",
@@ -96,7 +96,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:02.835531-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.144776-08:00"
   },
   "CFE-0101-CSAAN-0015-2025": {
     "numero": "CFE-0101-CSAAN-0015-2025",
@@ -105,7 +105,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GRUPO TECNOLOGIAS EOS SA DE CV,",
     "monto_adjudicado": "$4,660,150.00",
-    "ultima_lectura": "2026-11-28T14:25:02.887787-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.180402-08:00"
   },
   "CFE-0201-CSSAN-0003-2025": {
     "numero": "CFE-0201-CSSAN-0003-2025",
@@ -114,7 +114,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:02.936596-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.216428-08:00"
   },
   "CFE-0614-CSSAN-0030-2025": {
     "numero": "CFE-0614-CSSAN-0030-2025",
@@ -123,7 +123,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GRUPO INDUSTRIAL GARCON SA DE CV,",
     "monto_adjudicado": "$1,454,895.00",
-    "ultima_lectura": "2026-11-28T14:25:02.983265-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.253464-08:00"
   },
   "CFE-0101-CSAAN-0016-2025": {
     "numero": "CFE-0101-CSAAN-0016-2025",
@@ -132,7 +132,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MEXICANA DE LUBRICANTES SA DE CV,",
     "monto_adjudicado": "$951,400.00",
-    "ultima_lectura": "2026-11-28T14:25:03.034854-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.289409-08:00"
   },
   "CFE-0604-CSAAN-0012-2025": {
     "numero": "CFE-0604-CSAAN-0012-2025",
@@ -141,7 +141,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCTORA INNOVADORA DEL NOROESTE SA DE CV,DURO DE MEXICO SA DE CV,ELECTRICA VIRGO SA DE CV,FERNAN CICERON ALFARO HERNANDEZ,INTEGRADORA DE SERVICIOS Y ADQUISICIONES DE MEXICO SA DE CV,",
     "monto_adjudicado": "$1,249,078.70",
-    "ultima_lectura": "2026-11-28T14:25:03.084055-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.325481-08:00"
   },
   "CFE-0614-CSAAN-0005-2025": {
     "numero": "CFE-0614-CSAAN-0005-2025",
@@ -150,7 +150,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERGO EQUIPOS Y HERRAMIENTAS SA DE CV,SEGISA CHIHUAHUA SA DE CV,SAFETY SPOT SA DE CV,PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,DIQMA SOLUTIONS SA DE CV,INTEGRADORA DE SERVICIOS Y ADQUISICIONES DE MEXICO SA DE CV,AEE MARINE SERVICES SA DE CV,",
     "monto_adjudicado": "$829,881.22",
-    "ultima_lectura": "2026-11-28T14:25:03.132218-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.362989-08:00"
   },
   "CFE-0101-CSAAN-0014-2025": {
     "numero": "CFE-0101-CSAAN-0014-2025",
@@ -159,7 +159,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PREFORMADOS DE MEXICO SA DE CV,",
     "monto_adjudicado": "$903,075.00",
-    "ultima_lectura": "2026-11-28T14:25:03.178778-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.398990-08:00"
   },
   "CFE-0301-CSSAN-0022-2025": {
     "numero": "CFE-0301-CSSAN-0022-2025",
@@ -168,7 +168,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JESUS ARIEL PRIETO ORDOÑEZ,",
     "monto_adjudicado": "$120,000.00",
-    "ultima_lectura": "2026-11-28T14:25:03.225110-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.434713-08:00"
   },
   "CFE-0604-CSSAN-0027-2025": {
     "numero": "CFE-0604-CSSAN-0027-2025",
@@ -177,7 +177,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SUAMMEX BAJA RECYCLING SA DE CV,",
     "monto_adjudicado": "$487,860.00",
-    "ultima_lectura": "2026-11-28T14:25:03.275252-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.470141-08:00"
   },
   "CFE-0301-CSSAN-0021-2025": {
     "numero": "CFE-0301-CSSAN-0021-2025",
@@ -186,7 +186,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.325108-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.505408-08:00"
   },
   "CFE-0301-CSSAN-0020-2025": {
     "numero": "CFE-0301-CSSAN-0020-2025",
@@ -195,7 +195,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.378400-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.540428-08:00"
   },
   "CFE-0201-CSCON-0008-2025": {
     "numero": "CFE-0201-CSCON-0008-2025",
@@ -204,7 +204,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "OSCAR ALEJANDRO VAZQUEZ ARIAS,",
     "monto_adjudicado": "$1,428,563.51",
-    "ultima_lectura": "2026-11-28T14:25:03.424877-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.577610-08:00"
   },
   "CFE-0301-CSSAN-0018-2025": {
     "numero": "CFE-0301-CSSAN-0018-2025",
@@ -213,7 +213,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.469991-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.614224-08:00"
   },
   "CFE-0101-CACON-0030-2025": {
     "numero": "CFE-0101-CACON-0030-2025",
@@ -222,7 +222,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ASESORIAS ELECTRICAS DE BAJA CALIFORNIA SUR SA DE CV,",
     "monto_adjudicado": "$1,188,644.72",
-    "ultima_lectura": "2026-11-28T14:25:03.514024-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.651395-08:00"
   },
   "CFE-0604-CSAAA-0008-2025": {
     "numero": "CFE-0604-CSAAA-0008-2025",
@@ -231,7 +231,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONTROL TECNICO Y REPRESENTACIONES SA DE CV,DISTRIBUIDORA QUIMICA DE SONORA SA DE CV,LAUKA MEXICANA SA DE CV,QITSA SOLUCIONES QUIMICAS SA DE CV,R.G. REPRESENTACIONES PARA LABORATORIOS SA DE CV,",
     "monto_adjudicado": "$1,121,306.50",
-    "ultima_lectura": "2026-11-28T14:25:03.557300-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.687167-08:00"
   },
   "CFE-0101-CSAAN-0013-2025": {
     "numero": "CFE-0101-CSAAN-0013-2025",
@@ -240,7 +240,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DISTRIBUIDORA MAYECEN SA DE CV,ELECTRAMEX SA DE CV,ELEMENTOS ELECTRICOS SA DE CV,",
     "monto_adjudicado": "$3,269,540.00",
-    "ultima_lectura": "2026-11-28T14:25:03.598888-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.723109-08:00"
   },
   "CFE-0301-CSSAN-0019-2025": {
     "numero": "CFE-0301-CSSAN-0019-2025",
@@ -249,7 +249,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.641370-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.758931-08:00"
   },
   "CFE-0301-CSAAA-0006-2025": {
     "numero": "CFE-0301-CSAAA-0006-2025",
@@ -258,7 +258,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.682830-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.795002-08:00"
   },
   "CFE-0614-CSAAA-0011-2025": {
     "numero": "CFE-0614-CSAAA-0011-2025",
@@ -267,7 +267,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SISTEMAS CENTRALES DE LUBRICACION S A P I DE CV,CARFOX INDUSTRIAL SA DE CV,",
     "monto_adjudicado": "$324,831.86",
-    "ultima_lectura": "2026-11-28T14:25:03.725061-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.830788-08:00"
   },
   "CFE-0101-CACON-0029-2025": {
     "numero": "CFE-0101-CACON-0029-2025",
@@ -276,7 +276,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.767053-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.866654-08:00"
   },
   "CFE-0301-CSSAN-0017-2025": {
     "numero": "CFE-0301-CSSAN-0017-2025",
@@ -285,7 +285,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.808476-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.902359-08:00"
   },
   "CFE-0101-CACON-0028-2025": {
     "numero": "CFE-0101-CACON-0028-2025",
@@ -294,7 +294,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.849908-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.938002-08:00"
   },
   "CFE-0201-CSSAN-0002-2025": {
     "numero": "CFE-0201-CSSAN-0002-2025",
@@ -303,7 +303,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EQUIPOS ESPECIALES DE SEGURIDAD SA DE CV,",
     "monto_adjudicado": "$435,250.00",
-    "ultima_lectura": "2026-11-28T14:25:03.891533-08:00"
+    "ultima_lectura": "2026-11-28T16:18:43.978900-08:00"
   },
   "CFE-0201-CSSAN-0001-2025": {
     "numero": "CFE-0201-CSSAN-0001-2025",
@@ -312,7 +312,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.932944-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.018573-08:00"
   },
   "CFE-0101-CSAAA-0007-2025": {
     "numero": "CFE-0101-CSAAA-0007-2025",
@@ -321,7 +321,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:03.974268-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.095859-08:00"
   },
   "CFE-0101-CACON-0027-2025": {
     "numero": "CFE-0101-CACON-0027-2025",
@@ -330,7 +330,7 @@
     "estado": "Cancelado",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:04.014104-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.145313-08:00"
   },
   "CFE-0301-CSAAN-0004-2025": {
     "numero": "CFE-0301-CSAAN-0004-2025",
@@ -339,7 +339,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARIA CECILIA CUENCA CALPE,",
     "monto_adjudicado": "$11,745.00",
-    "ultima_lectura": "2026-11-28T14:25:04.054972-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.181332-08:00"
   },
   "CFE-0614-CSSAN-0029-2025": {
     "numero": "CFE-0614-CSSAN-0029-2025",
@@ -348,7 +348,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:04.094361-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.217736-08:00"
   },
   "CFE-0614-CSAAN-0004-2025": {
     "numero": "CFE-0614-CSAAN-0004-2025",
@@ -357,7 +357,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERVICIOS INTEGRADOS EN SISTEMAS DE ENFRIAMIENTO SA DE CV,",
     "monto_adjudicado": "$2,341,394.50",
-    "ultima_lectura": "2026-11-28T14:25:04.133363-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.259257-08:00"
   },
   "CFE-0604-CSSAN-0026-2025": {
     "numero": "CFE-0604-CSSAN-0026-2025",
@@ -366,7 +366,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GRUPO INDUSTRIAL GARCON SA DE CV,",
     "monto_adjudicado": "$1,544,001.60",
-    "ultima_lectura": "2026-11-28T14:25:04.172441-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.295927-08:00"
   },
   "CFE-0614-CSABN-0003-2025": {
     "numero": "CFE-0614-CSABN-0003-2025",
@@ -375,7 +375,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:04.212440-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.334276-08:00"
   },
   "CFE-0101-CACON-0026-2025": {
     "numero": "CFE-0101-CACON-0026-2025",
@@ -384,7 +384,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRANCISCO COTA OLACHEA,",
     "monto_adjudicado": "$656,171.11",
-    "ultima_lectura": "2026-11-28T14:25:04.252754-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.371621-08:00"
   },
   "CFE-0101-CSSAN-0024-2025": {
     "numero": "CFE-0101-CSSAN-0024-2025",
@@ -393,7 +393,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCCIONES SUMINISTROS Y MANTENIMIENTOS RG SA DE CV,JOSE LUIS ALPIZAR BAUTISTA,VCG LABORATORIO Y CONSTRUCCIONES DE OBRA CIVIL SA DE CV,",
     "monto_adjudicado": "$2,062,912.50",
-    "ultima_lectura": "2026-11-28T14:25:04.292831-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.407910-08:00"
   },
   "CFE-0201-CSAAA-0004-2025": {
     "numero": "CFE-0201-CSAAA-0004-2025",
@@ -402,7 +402,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MBATTERY NORTH AMERICA SA DE CV,",
     "monto_adjudicado": "$4,400,096.00",
-    "ultima_lectura": "2026-11-28T14:25:04.332903-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.444519-08:00"
   },
   "CFE-0614-CSAAA-0010-2025": {
     "numero": "CFE-0614-CSAAA-0010-2025",
@@ -411,7 +411,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GARLOCK DE MEXICO SA DE CV,INSUMOS INDUSTRIALES Y EMPAQUETADURAS SA DE CV,JEGOS SA DE CV,XHITAO SA DE CV,",
     "monto_adjudicado": "$770,733.73",
-    "ultima_lectura": "2026-11-28T14:25:04.375331-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.481037-08:00"
   },
   "CFE-0101-CACON-0025-2025": {
     "numero": "CFE-0101-CACON-0025-2025",
@@ -420,7 +420,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:04.415753-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.517428-08:00"
   },
   "CFE-0101-CACON-0024-2025": {
     "numero": "CFE-0101-CACON-0024-2025",
@@ -429,7 +429,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRANCISCO COTA OLACHEA,",
     "monto_adjudicado": "$1,260,268.53",
-    "ultima_lectura": "2026-11-28T14:25:04.459031-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.553887-08:00"
   },
   "CFE-0028-CSSAN-0003-2025": {
     "numero": "CFE-0028-CSSAN-0003-2025",
@@ -438,7 +438,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "TOKA INTERNACIONAL S A P I DE CV,",
     "monto_adjudicado": "$1,276,800.00",
-    "ultima_lectura": "2026-11-28T14:25:04.501762-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.589909-08:00"
   },
   "CFE-0101-CACON-0023-2025": {
     "numero": "CFE-0101-CACON-0023-2025",
@@ -447,7 +447,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:04.544316-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.625830-08:00"
   },
   "CFE-0614-CSSAN-0028-2025": {
     "numero": "CFE-0614-CSSAN-0028-2025",
@@ -456,7 +456,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "POWER ENGINEERING SERVICES AND SOLUTIONS SA DE CV,",
     "monto_adjudicado": "$1,337,307.78",
-    "ultima_lectura": "2026-11-28T14:25:04.585954-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.662269-08:00"
   },
   "CFE-0101-CSSAN-0022-2025": {
     "numero": "CFE-0101-CSSAN-0022-2025",
@@ -465,7 +465,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DAVID JAVIER ESQUIVEL PEREZ,GEN INDUSTRIAL SA DE CV,",
     "monto_adjudicado": "$402,000.00",
-    "ultima_lectura": "2026-11-28T14:25:04.626570-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.699069-08:00"
   },
   "CFE-0604-CSAAN-0011-2025": {
     "numero": "CFE-0604-CSAAN-0011-2025",
@@ -474,7 +474,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCTORA INNOVADORA DEL NOROESTE SA DE CV,",
     "monto_adjudicado": "$112,125.00",
-    "ultima_lectura": "2026-11-28T14:25:04.668271-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.736145-08:00"
   },
   "CFE-0101-ADCON-0004-2025": {
     "numero": "CFE-0101-ADCON-0004-2025",
@@ -483,7 +483,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IRIS SUSANA IBARRA BIBIANO,",
     "monto_adjudicado": "$133,040.08",
-    "ultima_lectura": "2026-11-28T14:25:04.710531-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.772679-08:00"
   },
   "CFE-0101-ADCON-0003-2025": {
     "numero": "CFE-0101-ADCON-0003-2025",
@@ -492,7 +492,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JORGE ALFREDO MARTINEZ GONZALEZ,",
     "monto_adjudicado": "$151,942.41",
-    "ultima_lectura": "2026-11-28T14:25:04.750629-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.809342-08:00"
   },
   "CFE-0101-ADCON-0002-2025": {
     "numero": "CFE-0101-ADCON-0002-2025",
@@ -501,7 +501,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MA. DEL SOCORRO LOZANO AGUILAR,",
     "monto_adjudicado": "$155,697.46",
-    "ultima_lectura": "2026-11-28T14:25:04.792959-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.845537-08:00"
   },
   "CFE-0101-ADCON-0001-2025": {
     "numero": "CFE-0101-ADCON-0001-2025",
@@ -510,7 +510,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRALTA CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$90,474.35",
-    "ultima_lectura": "2026-11-28T14:25:04.833065-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.881951-08:00"
   },
   "CFE-0201-ADAAN-0003-2025": {
     "numero": "CFE-0201-ADAAN-0003-2025",
@@ -519,7 +519,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ROE INMOBILIARIA Y ARRENDADORA S DE RL DE CV,",
     "monto_adjudicado": "$3,149,822.00",
-    "ultima_lectura": "2026-11-28T14:25:04.872830-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.918087-08:00"
   },
   "CFE-0028-CSSAN-0002-2025": {
     "numero": "CFE-0028-CSSAN-0002-2025",
@@ -528,7 +528,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "LAVADORES TECNICOS SA DE CV,",
     "monto_adjudicado": "$135,610.00",
-    "ultima_lectura": "2026-11-28T14:25:04.913100-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.954802-08:00"
   },
   "CFE-0201-CSCON-0007-2025": {
     "numero": "CFE-0201-CSCON-0007-2025",
@@ -537,7 +537,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:04.954464-08:00"
+    "ultima_lectura": "2026-11-28T16:18:44.991817-08:00"
   },
   "CFE-0614-CSSAN-0027-2025": {
     "numero": "CFE-0614-CSSAN-0027-2025",
@@ -546,7 +546,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:04.996039-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.029398-08:00"
   },
   "CFE-0101-CSSAN-0021-2025": {
     "numero": "CFE-0101-CSSAN-0021-2025",
@@ -555,7 +555,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JESUS ARIEL PRIETO ORDOÑEZ,",
     "monto_adjudicado": "$5,000,000.00",
-    "ultima_lectura": "2026-11-28T14:25:05.038106-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.065741-08:00"
   },
   "CFE-0614-CSSAA-0002-2025": {
     "numero": "CFE-0614-CSSAA-0002-2025",
@@ -564,7 +564,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CARFOX INDUSTRIAL SA DE CV,",
     "monto_adjudicado": "$2,374,722.23",
-    "ultima_lectura": "2026-11-28T14:25:05.080559-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.101821-08:00"
   },
   "CFE-0614-CSAAA-0009-2025": {
     "numero": "CFE-0614-CSAAA-0009-2025",
@@ -573,7 +573,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONTROL TECNICO Y REPRESENTACIONES SA DE CV,REACTIVOS Y SEGURIDAD INDUSTRIAL SA DE CV,LAUKA MEXICANA SA DE CV,",
     "monto_adjudicado": "$311,883.02",
-    "ultima_lectura": "2026-11-28T14:25:05.121730-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.137789-08:00"
   },
   "CFE-0101-CACON-0022-2025": {
     "numero": "CFE-0101-CACON-0022-2025",
@@ -582,7 +582,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:05.163511-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.173843-08:00"
   },
   "CFE-0101-CSSAN-0020-2025": {
     "numero": "CFE-0101-CSSAN-0020-2025",
@@ -591,7 +591,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IRIS SUSANA IBARRA BIBIANO,",
     "monto_adjudicado": "$1,620,000.00",
-    "ultima_lectura": "2026-11-28T14:25:05.233028-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.210309-08:00"
   },
   "CFE-0614-CSABN-0002-2025": {
     "numero": "CFE-0614-CSABN-0002-2025",
@@ -600,7 +600,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:05.276249-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.274589-08:00"
   },
   "CFE-0101-CSSAN-0019-2025": {
     "numero": "CFE-0101-CSSAN-0019-2025",
@@ -609,7 +609,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:05.316208-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.310744-08:00"
   },
   "CFE-0201-CSCON-0006-2025": {
     "numero": "CFE-0201-CSCON-0006-2025",
@@ -618,7 +618,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:05.356225-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.346902-08:00"
   },
   "CFE-0301-CSAAN-0003-2025": {
     "numero": "CFE-0301-CSAAN-0003-2025",
@@ -627,7 +627,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARIA CECILIA CUENCA CALPE,",
     "monto_adjudicado": "$21,342.00",
-    "ultima_lectura": "2026-11-28T14:25:05.397934-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.382612-08:00"
   },
   "CFE-0604-CSAAN-0010-2025": {
     "numero": "CFE-0604-CSAAN-0010-2025",
@@ -636,7 +636,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "TUBERIAS VISA SA DE CV,",
     "monto_adjudicado": "$1,472,292.78",
-    "ultima_lectura": "2026-11-28T14:25:05.439757-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.418812-08:00"
   },
   "CFE-0028-CSSAN-0001-2025": {
     "numero": "CFE-0028-CSSAN-0001-2025",
@@ -645,7 +645,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:05.482576-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.455260-08:00"
   },
   "CFE-0301-CSAAA-0005-2025": {
     "numero": "CFE-0301-CSAAA-0005-2025",
@@ -654,7 +654,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:05.524567-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.491795-08:00"
   },
   "CFE-0301-CSSAN-0016-2025": {
     "numero": "CFE-0301-CSSAN-0016-2025",
@@ -663,7 +663,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:05.565649-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.527910-08:00"
   },
   "CFE-0604-CSSAN-0025-2025": {
     "numero": "CFE-0604-CSSAN-0025-2025",
@@ -672,7 +672,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CARFOX INDUSTRIAL SA DE CV,",
     "monto_adjudicado": "$1,934,510.88",
-    "ultima_lectura": "2026-11-28T14:25:05.606922-08:00"
+    "ultima_lectura": "2026-11-28T16:18:45.563998-08:00"
   },
   "CFE-0101-CSAAA-0006-2025": {
     "numero": "CFE-0101-CSAAA-0006-2025",
@@ -681,7 +681,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMPUPROVEEDORES SA DE CV,SOLUCIONES EN INFORMATICA DEL NOROESTE SA DE CV,SUMIPAC DISTRIBUCION SA DE CV,XHITAO SA DE CV,",
     "monto_adjudicado": "$914,140.00",
-    "ultima_lectura": "2026-11-28T14:25:09.363320-08:00"
+    "ultima_lectura": "2026-11-28T16:18:48.979183-08:00"
   },
   "CFE-0301-CSSAN-0015-2025": {
     "numero": "CFE-0301-CSSAN-0015-2025",
@@ -690,7 +690,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FERNANDO SALGADO SAGUCHI,",
     "monto_adjudicado": "$548,631.47",
-    "ultima_lectura": "2026-11-28T14:25:09.413855-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.016985-08:00"
   },
   "CFE-0604-CSAAN-0008-2025": {
     "numero": "CFE-0604-CSAAN-0008-2025",
@@ -699,7 +699,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SUAMMEX BAJA RECYCLING SA DE CV,TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$665,818.00",
-    "ultima_lectura": "2026-11-28T14:25:09.463544-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.053937-08:00"
   },
   "CFE-0201-CSAAA-0003-2025": {
     "numero": "CFE-0201-CSAAA-0003-2025",
@@ -708,7 +708,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SCHWEITZER ENGINEERING LABORATORIES SA DE CV,",
     "monto_adjudicado": "$4,692,050.00",
-    "ultima_lectura": "2026-11-28T14:25:09.506215-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.092847-08:00"
   },
   "CFE-0604-CSAAN-0009-2025": {
     "numero": "CFE-0604-CSAAN-0009-2025",
@@ -717,7 +717,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCTORA INNOVADORA DEL NOROESTE SA DE CV,",
     "monto_adjudicado": "$1,894,619.58",
-    "ultima_lectura": "2026-11-28T14:25:09.551111-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.131330-08:00"
   },
   "CFE-0101-CSAAN-0012-2025": {
     "numero": "CFE-0101-CSAAN-0012-2025",
@@ -726,7 +726,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:09.596304-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.168420-08:00"
   },
   "CFE-0201-CACON-0001-2025": {
     "numero": "CFE-0201-CACON-0001-2025",
@@ -735,7 +735,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RAMLIZ CONSTRUCTORES SA DE CV,",
     "monto_adjudicado": "$9,063,167.04",
-    "ultima_lectura": "2026-11-28T14:25:09.640117-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.204829-08:00"
   },
   "CFE-0101-CACON-0021-2025": {
     "numero": "CFE-0101-CACON-0021-2025",
@@ -744,7 +744,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SIE2004136L1/HIN151117MG3/HIN151117MG3 - STEAMTECH INGENIERIA Y EFICIENCIA S DE RL DE CV,",
     "monto_adjudicado": "$1,628,032.59",
-    "ultima_lectura": "2026-11-28T14:25:09.681016-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.241865-08:00"
   },
   "CFE-0201-CSSON-0002-2025": {
     "numero": "CFE-0201-CSSON-0002-2025",
@@ -753,7 +753,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:09.723576-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.279537-08:00"
   },
   "CFE-0301-CSAAN-0002-2025": {
     "numero": "CFE-0301-CSAAN-0002-2025",
@@ -762,7 +762,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:09.765144-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.319692-08:00"
   },
   "CFE-0614-CSAAA-0008-2025": {
     "numero": "CFE-0614-CSAAA-0008-2025",
@@ -771,7 +771,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:09.808156-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.357778-08:00"
   },
   "CFE-0201-CSCON-0005-2025": {
     "numero": "CFE-0201-CSCON-0005-2025",
@@ -780,7 +780,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "HASHIRO DAMIEEN MAYORAL MEDELLIN,",
     "monto_adjudicado": "$2,809,117.74",
-    "ultima_lectura": "2026-11-28T14:25:09.856929-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.395585-08:00"
   },
   "CFE-0101-CSAAN-0011-2025": {
     "numero": "CFE-0101-CSAAN-0011-2025",
@@ -789,7 +789,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FERRETERIA POPULAR DEL NORTE SA DE CV,MACO SA,NIKSERVI SA DE CV,",
     "monto_adjudicado": "$235,456.00",
-    "ultima_lectura": "2026-11-28T14:25:09.905350-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.431602-08:00"
   },
   "CFE-0101-CSAAN-0010-2025": {
     "numero": "CFE-0101-CSAAN-0010-2025",
@@ -798,7 +798,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FORESTAL LA REFORMA SA DE CV,",
     "monto_adjudicado": "$3,555,433.00",
-    "ultima_lectura": "2026-11-28T14:25:09.952697-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.468868-08:00"
   },
   "CFE-0301-CSAAA-0004-2025": {
     "numero": "CFE-0301-CSAAA-0004-2025",
@@ -807,7 +807,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:09.995256-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.505891-08:00"
   },
   "CFE-0614-CSSAN-0026-2025": {
     "numero": "CFE-0614-CSSAN-0026-2025",
@@ -816,7 +816,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ELVIRA BETANCOURT ZAMORA,",
     "monto_adjudicado": "$651,200.00",
-    "ultima_lectura": "2026-11-28T14:25:10.037656-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.543645-08:00"
   },
   "CFE-0201-CSAAN-0005-2025": {
     "numero": "CFE-0201-CSAAN-0005-2025",
@@ -825,7 +825,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ESSENSTIALWEAR SAS DE CV,FERDINANDO PRIEGO ALMONTE,",
     "monto_adjudicado": "$630,673.48",
-    "ultima_lectura": "2026-11-28T14:25:10.086447-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.580167-08:00"
   },
   "CFE-0101-CSSAN-0018-2025": {
     "numero": "CFE-0101-CSSAN-0018-2025",
@@ -834,7 +834,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IRIS SUSANA IBARRA BIBIANO,",
     "monto_adjudicado": "$1,188,500.00",
-    "ultima_lectura": "2026-11-28T14:25:10.130558-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.617499-08:00"
   },
   "CFE-0604-CSSAN-0023-2025": {
     "numero": "CFE-0604-CSSAN-0023-2025",
@@ -843,7 +843,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "POWER ENGINEERING SERVICES AND SOLUTIONS SA DE CV,",
     "monto_adjudicado": "$1,057,716.00",
-    "ultima_lectura": "2026-11-28T14:25:10.173768-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.654822-08:00"
   },
   "CFE-0604-CSSAN-0024-2025": {
     "numero": "CFE-0604-CSSAN-0024-2025",
@@ -852,7 +852,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NORBERTO TORRES VEA,",
     "monto_adjudicado": "$1,898,560.75",
-    "ultima_lectura": "2026-11-28T14:25:10.216258-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.692477-08:00"
   },
   "CFE-0201-CSCON-0004-2025": {
     "numero": "CFE-0201-CSCON-0004-2025",
@@ -861,7 +861,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "LUIS DANIEL GOMEZ VERDUGO,",
     "monto_adjudicado": "$3,754,064.93",
-    "ultima_lectura": "2026-11-28T14:25:10.261841-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.729235-08:00"
   },
   "CFE-0614-CSSAN-0025-2025": {
     "numero": "CFE-0614-CSSAN-0025-2025",
@@ -870,7 +870,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "LETICIA COTA LOPEZ,",
     "monto_adjudicado": "$1,081,914.00",
-    "ultima_lectura": "2026-11-28T14:25:10.310654-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.766821-08:00"
   },
   "CFE-0604-CSSAN-0022-2025": {
     "numero": "CFE-0604-CSSAN-0022-2025",
@@ -879,7 +879,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CR SERVICIOS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$1,475,150.00",
-    "ultima_lectura": "2026-11-28T14:25:10.358262-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.803818-08:00"
   },
   "CFE-0604-CSSAN-0021-2025": {
     "numero": "CFE-0604-CSSAN-0021-2025",
@@ -888,7 +888,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ASESORIA Y SERVICIOS ANALITICOS SA DE CV,",
     "monto_adjudicado": "$178,780.00",
-    "ultima_lectura": "2026-11-28T14:25:10.404615-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.841957-08:00"
   },
   "CFE-0101-CSAAN-0009-2025": {
     "numero": "CFE-0101-CSAAN-0009-2025",
@@ -897,7 +897,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ALEJANDRA COVARRUBIAS TALAMANTE,",
     "monto_adjudicado": "$307,027.50",
-    "ultima_lectura": "2026-11-28T14:25:10.449310-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.878675-08:00"
   },
   "CFE-0614-CSSAN-0024-2025": {
     "numero": "CFE-0614-CSSAN-0024-2025",
@@ -906,7 +906,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRANCISCA BEJARANO ARIAS,",
     "monto_adjudicado": "$605,268.00",
-    "ultima_lectura": "2026-11-28T14:25:10.491988-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.917612-08:00"
   },
   "CFE-0101-CACON-0020-2025": {
     "numero": "CFE-0101-CACON-0020-2025",
@@ -915,7 +915,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SIE2004136L1/HIN151117MG3 - STEAMTECH INGENIERIA Y EFICIENCIA S DE RL DE CV,",
     "monto_adjudicado": "$1,603,443.26",
-    "ultima_lectura": "2026-11-28T14:25:10.533884-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.954728-08:00"
   },
   "CFE-0301-CSSAN-0014-2025": {
     "numero": "CFE-0301-CSSAN-0014-2025",
@@ -924,7 +924,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "YUSBIZARETH CORONADO CERVANTES,",
     "monto_adjudicado": "$97,137.00",
-    "ultima_lectura": "2026-11-28T14:25:10.577185-08:00"
+    "ultima_lectura": "2026-11-28T16:18:49.993184-08:00"
   },
   "CFE-0604-CSSAN-0020-2025": {
     "numero": "CFE-0604-CSSAN-0020-2025",
@@ -933,7 +933,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NORBERTO TORRES VEA,",
     "monto_adjudicado": "$1,323,000.00",
-    "ultima_lectura": "2026-11-28T14:25:10.620977-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.029602-08:00"
   },
   "CFE-0101-CSAAA-0005-2025": {
     "numero": "CFE-0101-CSAAA-0005-2025",
@@ -942,7 +942,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INTEGRADORA EN INFRAESTRUCTURA TECNOLOGICA IITESA SA DE CV,",
     "monto_adjudicado": "$202,200.00",
-    "ultima_lectura": "2026-11-28T14:25:10.664150-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.067368-08:00"
   },
   "CFE-0301-CSSAN-0013-2025": {
     "numero": "CFE-0301-CSSAN-0013-2025",
@@ -951,7 +951,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SONIA GUADALUPE CHACON,",
     "monto_adjudicado": "$291,000.00",
-    "ultima_lectura": "2026-11-28T14:25:10.711843-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.104113-08:00"
   },
   "CFE-0604-CSSAN-0019-2025": {
     "numero": "CFE-0604-CSSAN-0019-2025",
@@ -960,7 +960,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARIA CECILIA CUENCA CALPE,",
     "monto_adjudicado": "$1,915,944.00",
-    "ultima_lectura": "2026-11-28T14:25:10.760467-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.141575-08:00"
   },
   "CFE-0604-CSSAN-0018-2025": {
     "numero": "CFE-0604-CSSAN-0018-2025",
@@ -969,7 +969,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "AUTOSERVICIO CORDOVA SA DE CV,",
     "monto_adjudicado": "$801,000.00",
-    "ultima_lectura": "2026-11-28T14:25:10.806387-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.177626-08:00"
   },
   "CFE-0604-CSSAA-0002-2025": {
     "numero": "CFE-0604-CSSAA-0002-2025",
@@ -978,7 +978,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CNR INDUSTRIES DE MEXICO SA DE CV,",
     "monto_adjudicado": "$1,322,046.00",
-    "ultima_lectura": "2026-11-28T14:25:10.848607-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.214488-08:00"
   },
   "CFE-0101-CSAAA-0004-2025": {
     "numero": "CFE-0101-CSAAA-0004-2025",
@@ -987,7 +987,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:10.891865-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.250952-08:00"
   },
   "CFE-0301-CSAAA-0003-2025": {
     "numero": "CFE-0301-CSAAA-0003-2025",
@@ -996,7 +996,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMPUPROVEEDORES SA DE CV,",
     "monto_adjudicado": "$188,850.43",
-    "ultima_lectura": "2026-11-28T14:25:10.935081-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.288698-08:00"
   },
   "CFE-0101-CSSAN-0017-2025": {
     "numero": "CFE-0101-CSSAN-0017-2025",
@@ -1005,7 +1005,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GEN INDUSTRIAL SA DE CV,RECOLECTORA DE DESECHOS Y RESIDUOS KING KONG SA DE CV,",
     "monto_adjudicado": "$305,568.00",
-    "ultima_lectura": "2026-11-28T14:25:10.976634-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.326028-08:00"
   },
   "CFE-0101-CSSAN-0016-2025": {
     "numero": "CFE-0101-CSSAN-0016-2025",
@@ -1014,7 +1014,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ALEJANDRA LOPEZ ALDUENDA,ENERGIA Y CONFORT DEL NOROESTE S DE RL DE CV,FERNANDO SALGADO SAGUCHI,GILBERTO IGNACIO PAREDES TRASVIÑA,OSCAR ADOLFO AYALA OSUNA,REFRIGERACION LEAL S DE RL DE CV,",
     "monto_adjudicado": "$4,706,838.40",
-    "ultima_lectura": "2026-11-28T14:25:11.020987-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.364690-08:00"
   },
   "CFE-0101-CSSAN-0015-2025": {
     "numero": "CFE-0101-CSSAN-0015-2025",
@@ -1023,7 +1023,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EMMA NOELIA VERDUGO CHIHUAHUA,JOSE RAMIRO CONTRERAS RAMIREZ,MARIA ISABEL AVILA RIVERA,OPERADORA RIO COLORADO S DE RL DE CV,",
     "monto_adjudicado": "$248,600.00",
-    "ultima_lectura": "2026-11-28T14:25:11.064321-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.401451-08:00"
   },
   "CFE-0101-CSAAN-0008-2025": {
     "numero": "CFE-0101-CSAAN-0008-2025",
@@ -1032,7 +1032,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MACO SA,",
     "monto_adjudicado": "$650,000.00",
-    "ultima_lectura": "2026-11-28T14:25:11.111789-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.438701-08:00"
   },
   "CFE-0301-CSAAA-0002-2025": {
     "numero": "CFE-0301-CSAAA-0002-2025",
@@ -1041,7 +1041,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ELECTROMECANICOS MONTERREY SA DE CV,L Y F INGENIERIA SA DE CV,",
     "monto_adjudicado": "$3,105,090.32",
-    "ultima_lectura": "2026-11-28T14:25:11.166801-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.474800-08:00"
   },
   "CFE-0101-CSSAN-0012-2025": {
     "numero": "CFE-0101-CSSAN-0012-2025",
@@ -1050,7 +1050,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EFRAIN ORTIZ JIMENEZ,",
     "monto_adjudicado": "$1,710,160.00",
-    "ultima_lectura": "2026-11-28T14:25:11.218528-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.511865-08:00"
   },
   "CFE-0201-CSAAN-0004-2025": {
     "numero": "CFE-0201-CSAAN-0004-2025",
@@ -1059,7 +1059,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JOSE MANUEL RODRIGUEZ GAMBOA,",
     "monto_adjudicado": "$1,375,920.00",
-    "ultima_lectura": "2026-11-28T14:25:11.274051-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.548012-08:00"
   },
   "CFE-0614-CSAAN-0003-2025": {
     "numero": "CFE-0614-CSAAN-0003-2025",
@@ -1068,7 +1068,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PRAXAIR MEXICO S DE RL DE CV,INFRA SA DE CV,",
     "monto_adjudicado": "$92,250.65",
-    "ultima_lectura": "2026-11-28T14:25:11.325312-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.585311-08:00"
   },
   "CFE-0101-CSAAN-0007-2025": {
     "numero": "CFE-0101-CSAAN-0007-2025",
@@ -1077,7 +1077,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ANDERSON CONECTORES SA DE CV,",
     "monto_adjudicado": "$928,021.05",
-    "ultima_lectura": "2026-11-28T14:25:11.374321-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.621382-08:00"
   },
   "CFE-0101-CACON-0019-2025": {
     "numero": "CFE-0101-CACON-0019-2025",
@@ -1086,7 +1086,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$6,174,101.99",
-    "ultima_lectura": "2026-11-28T14:25:11.421357-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.658816-08:00"
   },
   "CFE-0201-CSCON-0003-2025": {
     "numero": "CFE-0201-CSCON-0003-2025",
@@ -1095,7 +1095,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:11.469952-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.694777-08:00"
   },
   "CFE-0101-CSAAA-0003-2025": {
     "numero": "CFE-0101-CSAAA-0003-2025",
@@ -1104,7 +1104,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERVICIOS Y EXPANSIONES DE MEMORIA RAM SA DE CV,",
     "monto_adjudicado": "$2,857,003.00",
-    "ultima_lectura": "2026-11-28T14:25:11.517627-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.732245-08:00"
   },
   "CFE-0301-CSSAN-0012-2025": {
     "numero": "CFE-0301-CSSAN-0012-2025",
@@ -1113,7 +1113,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RECOLECTORA DE DESECHOS Y RESIDUOS KING KONG SA DE CV,",
     "monto_adjudicado": "$127,194.00",
-    "ultima_lectura": "2026-11-28T14:25:11.566155-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.768011-08:00"
   },
   "CFE-0614-CSAAA-0007-2025": {
     "numero": "CFE-0614-CSAAA-0007-2025",
@@ -1122,7 +1122,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "TEKBOM SA DE CV,",
     "monto_adjudicado": "$66,458.66",
-    "ultima_lectura": "2026-11-28T14:25:11.614464-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.804828-08:00"
   },
   "CFE-0101-CSSAN-0014-2025": {
     "numero": "CFE-0101-CSSAN-0014-2025",
@@ -1131,7 +1131,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JOSE MARTIN VAZQUEZ .,",
     "monto_adjudicado": "$1,025,750.00",
-    "ultima_lectura": "2026-11-28T14:25:11.662973-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.841257-08:00"
   },
   "CFE-0201-CSAAN-0003-2025": {
     "numero": "CFE-0201-CSAAN-0003-2025",
@@ -1140,7 +1140,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:11.709099-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.878868-08:00"
   },
   "CFE-0301-CSSAN-0011-2025": {
     "numero": "CFE-0301-CSSAN-0011-2025",
@@ -1149,7 +1149,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:11.757779-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.916722-08:00"
   },
   "CFE-0101-CSAAN-0006-2025": {
     "numero": "CFE-0101-CSAAN-0006-2025",
@@ -1158,7 +1158,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMERCIAL ESPECIALIZADA DE MATERIALES SA DE CV,DISTRIBUIDORA MAYECEN SA DE CV,",
     "monto_adjudicado": "$3,890,494.10",
-    "ultima_lectura": "2026-11-28T14:25:11.806465-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.954619-08:00"
   },
   "CFE-0301-CSSAN-0010-2025": {
     "numero": "CFE-0301-CSSAN-0010-2025",
@@ -1167,7 +1167,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EFRAIN ORTIZ JIMENEZ,MOISES JIMENEZ EMETERIO,",
     "monto_adjudicado": "$3,811,292.99",
-    "ultima_lectura": "2026-11-28T14:25:11.857376-08:00"
+    "ultima_lectura": "2026-11-28T16:18:50.991346-08:00"
   },
   "CFE-0101-CSSAN-0013-2025": {
     "numero": "CFE-0101-CSSAN-0013-2025",
@@ -1176,7 +1176,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JOSE FRANCISCO TAPIA LOPEZ,MR ENERGY MANAGER S DE RL DE CV,ROE INMOBILIARIA Y ARRENDADORA S DE RL DE CV,",
     "monto_adjudicado": "$3,932,000.00",
-    "ultima_lectura": "2026-11-28T14:25:11.905877-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.028854-08:00"
   },
   "CFE-0604-ADABN-0001-2025": {
     "numero": "CFE-0604-ADABN-0001-2025",
@@ -1185,7 +1185,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "OLGA LORENA PADILLA GALVAN,",
     "monto_adjudicado": "$1,498,000.00",
-    "ultima_lectura": "2026-11-28T14:25:11.954532-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.065456-08:00"
   },
   "CFE-0101-CACON-0018-2025": {
     "numero": "CFE-0101-CACON-0018-2025",
@@ -1194,7 +1194,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INGENIERIA ROJO S DE RL DE CV,",
     "monto_adjudicado": "$858,453.60",
-    "ultima_lectura": "2026-11-28T14:25:12.002986-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.102576-08:00"
   },
   "CFE-0604-CSSAN-0017-2025": {
     "numero": "CFE-0604-CSSAN-0017-2025",
@@ -1203,7 +1203,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ELECTROEMBOBINADOS DEL PACIFICO S DE RL DE CV,",
     "monto_adjudicado": "$345,000.00",
-    "ultima_lectura": "2026-11-28T14:25:12.053673-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.139720-08:00"
   },
   "CFE-0604-CSSAN-0016-2025": {
     "numero": "CFE-0604-CSSAN-0016-2025",
@@ -1212,7 +1212,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CARFOX INDUSTRIAL SA DE CV,",
     "monto_adjudicado": "$1,194,804.00",
-    "ultima_lectura": "2026-11-28T14:25:12.134174-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.177235-08:00"
   },
   "CFE-0604-CSSAN-0015-2025": {
     "numero": "CFE-0604-CSSAN-0015-2025",
@@ -1221,7 +1221,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "OLGA LORENA PADILLA GALVAN,",
     "monto_adjudicado": "$1,395,721.95",
-    "ultima_lectura": "2026-11-28T14:25:12.183261-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.214753-08:00"
   },
   "CFE-0604-CSSAN-0014-2025": {
     "numero": "CFE-0604-CSSAN-0014-2025",
@@ -1230,7 +1230,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARCILLA E HIJOS SA DE CV,",
     "monto_adjudicado": "$717,629.22",
-    "ultima_lectura": "2026-11-28T14:25:12.233462-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.264102-08:00"
   },
   "CFE-0604-CSAAA-0007-2025": {
     "numero": "CFE-0604-CSAAA-0007-2025",
@@ -1239,7 +1239,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "VIMA SUMINISTROS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$1,076,448.84",
-    "ultima_lectura": "2026-11-28T14:25:12.285886-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.314493-08:00"
   },
   "CFE-0101-CSAAA-0002-2025": {
     "numero": "CFE-0101-CSAAA-0002-2025",
@@ -1248,7 +1248,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMERCIALIZADORA MERC INTERNACIONAL SA DE CV,MAYOREO ELECTROMECANICO SA DE CV,TEMPOEL MEXICO SA DE CV,",
     "monto_adjudicado": "$960,020.25",
-    "ultima_lectura": "2026-11-28T14:25:12.336859-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.351083-08:00"
   },
   "CFE-0301-CSSAN-0009-2025": {
     "numero": "CFE-0301-CSSAN-0009-2025",
@@ -1257,7 +1257,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:12.382721-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.387054-08:00"
   },
   "CFE-0201-CSAAN-0002-2025": {
     "numero": "CFE-0201-CSAAN-0002-2025",
@@ -1266,7 +1266,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MIGUEL ANGEL BARRERA MORENO,",
     "monto_adjudicado": "$744,223.00",
-    "ultima_lectura": "2026-11-28T14:25:12.426122-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.423169-08:00"
   },
   "CFE-0201-CSAAN-0001-2025": {
     "numero": "CFE-0201-CSAAN-0001-2025",
@@ -1275,7 +1275,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:12.495153-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.470334-08:00"
   },
   "CFE-0201-CSSON-0001-2025": {
     "numero": "CFE-0201-CSSON-0001-2025",
@@ -1284,7 +1284,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:12.565256-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.506982-08:00"
   },
   "CFE-0614-CSAAN-0002-2025": {
     "numero": "CFE-0614-CSAAN-0002-2025",
@@ -1293,7 +1293,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MIGUEL ANGEL RENTERIA FLORES,ARMANDO FERNANDO RAMIREZ ALVA,FYSI DEL NOROESTE SAS DE CV,CONSTRUCTORA INNOVADORA DEL NOROESTE SA DE CV,EUROELECTRICA SA DE CV,P&R INDUSTRIAL S DE RL DE CV,CONTROLES INDUSTRIALES Y ANALITICOS SA DE CV,VAESYCO INDUSTRIAL Y MINERO SA DE CV,",
     "monto_adjudicado": "$1,128,873.04",
-    "ultima_lectura": "2026-11-28T14:25:12.645827-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.544200-08:00"
   },
   "CFE-0101-CSAAN-0005-2025": {
     "numero": "CFE-0101-CSAAN-0005-2025",
@@ -1302,7 +1302,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FORESTAL LA REFORMA SA DE CV,IMPREGNACIONES ESPECIALES SA DE CV,",
     "monto_adjudicado": "$7,875,308.00",
-    "ultima_lectura": "2026-11-28T14:25:12.691401-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.581986-08:00"
   },
   "CFE-0301-CSSAN-0008-2025": {
     "numero": "CFE-0301-CSSAN-0008-2025",
@@ -1311,7 +1311,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:12.735320-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.618800-08:00"
   },
   "CFE-0101-CASON-0002-2025": {
     "numero": "CFE-0101-CASON-0002-2025",
@@ -1320,7 +1320,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "VIANCA KARINA CASTAÑEDA AMADOR,",
     "monto_adjudicado": "$209,495.05",
-    "ultima_lectura": "2026-11-28T14:25:12.776345-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.655138-08:00"
   },
   "CFE-0101-CACON-0017-2025": {
     "numero": "CFE-0101-CACON-0017-2025",
@@ -1329,7 +1329,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:12.817380-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.691852-08:00"
   },
   "CFE-0604-CSCON-0003-2025": {
     "numero": "CFE-0604-CSCON-0003-2025",
@@ -1338,7 +1338,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FASEI-INTECH S DE RL DE CV,",
     "monto_adjudicado": "$1,800,376.34",
-    "ultima_lectura": "2026-11-28T14:25:12.859592-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.728138-08:00"
   },
   "CFE-0201-CSCON-0002-2025": {
     "numero": "CFE-0201-CSCON-0002-2025",
@@ -1347,7 +1347,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$4,197,253.95",
-    "ultima_lectura": "2026-11-28T14:25:12.901096-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.764593-08:00"
   },
   "CFE-0604-CSSAN-0012-2025": {
     "numero": "CFE-0604-CSSAN-0012-2025",
@@ -1356,7 +1356,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "AUTOSERVICIO CORDOVA SA DE CV,",
     "monto_adjudicado": "$491,798.30",
-    "ultima_lectura": "2026-11-28T14:25:12.943983-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.800914-08:00"
   },
   "CFE-0101-CSSAN-0011-2025": {
     "numero": "CFE-0101-CSSAN-0011-2025",
@@ -1365,7 +1365,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCCIONES SUMINISTROS Y MANTENIMIENTOS RG SA DE CV,NODO INGENIERIA SA DE CV,",
     "monto_adjudicado": "$4,638,975.00",
-    "ultima_lectura": "2026-11-28T14:25:12.986298-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.838776-08:00"
   },
   "CFE-0201-CSCON-0001-2025": {
     "numero": "CFE-0201-CSCON-0001-2025",
@@ -1374,7 +1374,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$1,466,050.70",
-    "ultima_lectura": "2026-11-28T14:25:13.027582-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.875067-08:00"
   },
   "CFE-0101-CSAAN-0004-2025": {
     "numero": "CFE-0101-CSAAN-0004-2025",
@@ -1383,7 +1383,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CLAUDIA ELENA GARZA MONTEMAYOR,",
     "monto_adjudicado": "$330,000.00",
-    "ultima_lectura": "2026-11-28T14:25:13.070988-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.911751-08:00"
   },
   "CFE-0604-CSAAN-0007-2025": {
     "numero": "CFE-0604-CSAAN-0007-2025",
@@ -1392,7 +1392,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INTEGRADORA DE SERVICIOS Y ADQUISICIONES DE MEXICO SA DE CV,OFFICE FURNITURE MANUFACTURING S DE RL DE CV,",
     "monto_adjudicado": "$538,572.00",
-    "ultima_lectura": "2026-11-28T14:25:13.113183-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.948086-08:00"
   },
   "CFE-0614-CSAAA-0006-2025": {
     "numero": "CFE-0614-CSAAA-0006-2025",
@@ -1401,7 +1401,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$1,752,667.91",
-    "ultima_lectura": "2026-11-28T14:25:13.155916-08:00"
+    "ultima_lectura": "2026-11-28T16:18:51.984297-08:00"
   },
   "CFE-0101-CSAAA-0001-2025": {
     "numero": "CFE-0101-CSAAA-0001-2025",
@@ -1410,7 +1410,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PATRICIA GUTIERREZ CASAÑAS,",
     "monto_adjudicado": "$1,128,160.00",
-    "ultima_lectura": "2026-11-28T14:25:13.200315-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.020480-08:00"
   },
   "CFE-0604-CSSAN-0013-2025": {
     "numero": "CFE-0604-CSSAN-0013-2025",
@@ -1419,7 +1419,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE B C S DE RL DE CV,",
     "monto_adjudicado": "$786,200.00",
-    "ultima_lectura": "2026-11-28T14:25:13.244299-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.056656-08:00"
   },
   "CFE-0101-CACON-0016-2025": {
     "numero": "CFE-0101-CACON-0016-2025",
@@ -1428,7 +1428,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRANCISCO COTA OLACHEA,",
     "monto_adjudicado": "$2,374,203.91",
-    "ultima_lectura": "2026-11-28T14:25:13.285573-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.096976-08:00"
   },
   "CFE-0101-CSSAN-0010-2025": {
     "numero": "CFE-0101-CSSAN-0010-2025",
@@ -1437,7 +1437,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "TRANSMISION Y RECEPCION SA DE CV,",
     "monto_adjudicado": "$1,787,500.00",
-    "ultima_lectura": "2026-11-28T14:25:13.325403-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.134386-08:00"
   },
   "CFE-0301-CSSAN-0007-2025": {
     "numero": "CFE-0301-CSSAN-0007-2025",
@@ -1446,7 +1446,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:13.366581-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.171741-08:00"
   },
   "CFE-0614-CSSAN-0023-2025": {
     "numero": "CFE-0614-CSSAN-0023-2025",
@@ -1455,7 +1455,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MIGUEL ANGEL RENTERIA FLORES,",
     "monto_adjudicado": "$778,701.42",
-    "ultima_lectura": "2026-11-28T14:25:13.407388-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.208638-08:00"
   },
   "CFE-0201-CSAAA-0002-2025": {
     "numero": "CFE-0201-CSAAA-0002-2025",
@@ -1464,7 +1464,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRENCH CHIC SA DE CV,",
     "monto_adjudicado": "$1,474,605.00",
-    "ultima_lectura": "2026-11-28T14:25:13.455945-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.244836-08:00"
   },
   "CFE-0604-CSAAA-0006-2025": {
     "numero": "CFE-0604-CSAAA-0006-2025",
@@ -1473,7 +1473,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "TECAM TECNOLOGIAS AMBIENTALES DE MEXICO S DE RL DE CV,",
     "monto_adjudicado": "$1,555,163.64",
-    "ultima_lectura": "2026-11-28T14:25:13.498010-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.282084-08:00"
   },
   "CFE-0101-CACON-0015-2025": {
     "numero": "CFE-0101-CACON-0015-2025",
@@ -1482,7 +1482,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCTORA DE OBRAS Y PROYECTOS ELECTRICOS DE MICHOACAN SA DE,",
     "monto_adjudicado": "$2,986,175.08",
-    "ultima_lectura": "2026-11-28T14:25:13.541662-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.319805-08:00"
   },
   "CFE-0614-CSSAN-0022-2025": {
     "numero": "CFE-0614-CSSAN-0022-2025",
@@ -1491,7 +1491,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GRUAS MANIOBRAS Y MONTAJES SEH ESPECIALIZADOS SA DE CV,",
     "monto_adjudicado": "$1,675,968.00",
-    "ultima_lectura": "2026-11-28T14:25:13.588344-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.357497-08:00"
   },
   "CFE-0604-CSAAA-0005-2025": {
     "numero": "CFE-0604-CSAAA-0005-2025",
@@ -1500,7 +1500,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ELECTRICA VIRGO SA DE CV,",
     "monto_adjudicado": "$816,000.00",
-    "ultima_lectura": "2026-11-28T14:25:13.632101-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.393880-08:00"
   },
   "CFE-0101-CACON-0014-2025": {
     "numero": "CFE-0101-CACON-0014-2025",
@@ -1509,7 +1509,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:13.673732-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.430340-08:00"
   },
   "CFE-0101-CACON-0013-2025": {
     "numero": "CFE-0101-CACON-0013-2025",
@@ -1518,7 +1518,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MA. DEL SOCORRO LOZANO AGUILAR,",
     "monto_adjudicado": "$2,987,833.49",
-    "ultima_lectura": "2026-11-28T14:25:13.716509-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.466290-08:00"
   },
   "CFE-0604-CSSAN-0011-2025": {
     "numero": "CFE-0604-CSSAN-0011-2025",
@@ -1527,7 +1527,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:13.761440-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.502792-08:00"
   },
   "CFE-0604-CSSAN-0010-2025": {
     "numero": "CFE-0604-CSSAN-0010-2025",
@@ -1536,7 +1536,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DYMELEC SA DE CV,",
     "monto_adjudicado": "$370,742.13",
-    "ultima_lectura": "2026-11-28T14:25:13.807250-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.538795-08:00"
   },
   "CFE-0604-CSCON-0002-2025": {
     "numero": "CFE-0604-CSCON-0002-2025",
@@ -1545,7 +1545,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FASEI-INTECH S DE RL DE CV,",
     "monto_adjudicado": "$1,822,222.75",
-    "ultima_lectura": "2026-11-28T14:25:13.852088-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.575577-08:00"
   },
   "CFE-0604-CSSAN-0009-2025": {
     "numero": "CFE-0604-CSSAN-0009-2025",
@@ -1554,7 +1554,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROBILL CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$1,399,829.90",
-    "ultima_lectura": "2026-11-28T14:25:13.904314-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.612052-08:00"
   },
   "CFE-0604-CSSAN-0008-2025": {
     "numero": "CFE-0604-CSSAN-0008-2025",
@@ -1563,7 +1563,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RECONSTRUCTORA ALPHA SA DE CV,",
     "monto_adjudicado": "$1,431,390.72",
-    "ultima_lectura": "2026-11-28T14:25:13.955115-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.648546-08:00"
   },
   "CFE-0101-CACON-0012-2025": {
     "numero": "CFE-0101-CACON-0012-2025",
@@ -1572,7 +1572,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCTORA DE OBRAS Y PROYECTOS ELECTRICOS DE MICHOACAN SA DE,",
     "monto_adjudicado": "$3,777,105.08",
-    "ultima_lectura": "2026-11-28T14:25:14.002937-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.684644-08:00"
   },
   "CFE-0101-CACON-0011-2025": {
     "numero": "CFE-0101-CACON-0011-2025",
@@ -1581,7 +1581,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EDISON CONSTRUCTORA DE BAJA CALIFORNIA S DE RL DE CV,",
     "monto_adjudicado": "$2,368,515.46",
-    "ultima_lectura": "2026-11-28T14:25:14.054434-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.720882-08:00"
   },
   "CFE-0101-CACON-0010-2025": {
     "numero": "CFE-0101-CACON-0010-2025",
@@ -1590,7 +1590,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:14.104204-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.756693-08:00"
   },
   "CFE-0101-CSAAN-0003-2025": {
     "numero": "CFE-0101-CSAAN-0003-2025",
@@ -1599,7 +1599,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ANAEL DEL NOROESTE SA DE CV,ZURIVE INDUSTRIAL DE MEXICO SA DE CV,",
     "monto_adjudicado": "$1,295,295.00",
-    "ultima_lectura": "2026-11-28T14:25:14.152541-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.793331-08:00"
   },
   "CFE-0301-CSAAA-0001-2025": {
     "numero": "CFE-0301-CSAAA-0001-2025",
@@ -1608,7 +1608,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:14.203269-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.829595-08:00"
   },
   "CFE-0101-CACON-0009-2025": {
     "numero": "CFE-0101-CACON-0009-2025",
@@ -1617,7 +1617,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRANCISCO COTA OLACHEA,",
     "monto_adjudicado": "$613,613.68",
-    "ultima_lectura": "2026-11-28T14:25:14.253666-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.866393-08:00"
   },
   "CFE-0101-CACON-0008-2025": {
     "numero": "CFE-0101-CACON-0008-2025",
@@ -1626,7 +1626,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRANCISCO COTA OLACHEA,",
     "monto_adjudicado": "$2,746,721.21",
-    "ultima_lectura": "2026-11-28T14:25:14.302649-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.902265-08:00"
   },
   "CFE-0101-CACON-0007-2025": {
     "numero": "CFE-0101-CACON-0007-2025",
@@ -1635,7 +1635,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "OMAR MONTIEL BONILLA,",
     "monto_adjudicado": "$1,153,374.05",
-    "ultima_lectura": "2026-11-28T14:25:14.351980-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.938719-08:00"
   },
   "CFE-0301-CSSAN-0006-2025": {
     "numero": "CFE-0301-CSSAN-0006-2025",
@@ -1644,7 +1644,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GRUPO CORPORATIVO PIBC S DE RL DE CV,",
     "monto_adjudicado": "$276,446.70",
-    "ultima_lectura": "2026-11-28T14:25:14.400776-08:00"
+    "ultima_lectura": "2026-11-28T16:18:52.974712-08:00"
   },
   "CFE-0301-CSSAN-0004-2025": {
     "numero": "CFE-0301-CSSAN-0004-2025",
@@ -1653,7 +1653,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GEN INDUSTRIAL SA DE CV,",
     "monto_adjudicado": "$316,392.96",
-    "ultima_lectura": "2026-11-28T14:25:14.449571-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.010839-08:00"
   },
   "CFE-0201-ADAAN-0002-2025": {
     "numero": "CFE-0201-ADAAN-0002-2025",
@@ -1662,7 +1662,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NEZCO SA DE CV,",
     "monto_adjudicado": "$1,090,083.68",
-    "ultima_lectura": "2026-11-28T14:25:14.500165-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.046613-08:00"
   },
   "CFE-0614-CSSAN-0021-2025": {
     "numero": "CFE-0614-CSSAN-0021-2025",
@@ -1671,7 +1671,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ELVIRA BETANCOURT ZAMORA,",
     "monto_adjudicado": "$835,413.32",
-    "ultima_lectura": "2026-11-28T14:25:14.546387-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.082394-08:00"
   },
   "CFE-0301-CSSAN-0005-2025": {
     "numero": "CFE-0301-CSSAN-0005-2025",
@@ -1680,7 +1680,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ARMANDINA VALENZUELA VEGA,OPERADORA RIO COLORADO S DE RL DE CV,",
     "monto_adjudicado": "$191,829.40",
-    "ultima_lectura": "2026-11-28T14:25:14.593494-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.117855-08:00"
   },
   "CFE-0101-CSSAN-0009-2025": {
     "numero": "CFE-0101-CSSAN-0009-2025",
@@ -1689,7 +1689,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JOSE FRANCISCO TAPIA LOPEZ,NODO INGENIERIA SA DE CV,",
     "monto_adjudicado": "$1,344,552.00",
-    "ultima_lectura": "2026-11-28T14:25:14.639841-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.153572-08:00"
   },
   "CFE-0604-CSAAA-0004-2025": {
     "numero": "CFE-0604-CSAAA-0004-2025",
@@ -1698,7 +1698,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$199,298.33",
-    "ultima_lectura": "2026-11-28T14:25:14.685492-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.189278-08:00"
   },
   "CFE-0614-CSSAN-0020-2025": {
     "numero": "CFE-0614-CSSAN-0020-2025",
@@ -1707,7 +1707,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SACRAMENTO ZEPEDA GARCIA,",
     "monto_adjudicado": "$227,700.00",
-    "ultima_lectura": "2026-11-28T14:25:14.727876-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.225125-08:00"
   },
   "CFE-0604-CSAAN-0006-2025": {
     "numero": "CFE-0604-CSAAN-0006-2025",
@@ -1716,7 +1716,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARIA CECILIA CUENCA CALPE,",
     "monto_adjudicado": "$1,152,973.94",
-    "ultima_lectura": "2026-11-28T14:25:14.770797-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.260903-08:00"
   },
   "CFE-0614-CSSAN-0019-2025": {
     "numero": "CFE-0614-CSSAN-0019-2025",
@@ -1725,7 +1725,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MATILDE LOPEZ GONZALEZ,",
     "monto_adjudicado": "$332,054.64",
-    "ultima_lectura": "2026-11-28T14:25:14.813572-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.297924-08:00"
   },
   "CFE-0604-CSCON-0001-2025": {
     "numero": "CFE-0604-CSCON-0001-2025",
@@ -1734,7 +1734,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMPAÑIA ABASTECEDORA MEXICANA SA DE CV,",
     "monto_adjudicado": "$1,808,665.28",
-    "ultima_lectura": "2026-11-28T14:25:14.856351-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.334343-08:00"
   },
   "CFE-0604-CSAAN-0005-2025": {
     "numero": "CFE-0604-CSAAN-0005-2025",
@@ -1743,7 +1743,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INGENIERIA INSPECCION Y DESAZOLVE SA DE CV,",
     "monto_adjudicado": "$609,319.10",
-    "ultima_lectura": "2026-11-28T14:25:14.900561-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.371709-08:00"
   },
   "CFE-0101-CASON-0001-2025": {
     "numero": "CFE-0101-CASON-0001-2025",
@@ -1752,7 +1752,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ANPAB INGENIERIA & CONSTRUCCION S DE RL DE CV,",
     "monto_adjudicado": "$4,074,842.38",
-    "ultima_lectura": "2026-11-28T14:25:14.944515-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.408271-08:00"
   },
   "CFE-0101-CSSAN-0008-2025": {
     "numero": "CFE-0101-CSSAN-0008-2025",
@@ -1761,7 +1761,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCCIONES SUMINISTROS Y MANTENIMIENTOS RG SA DE CV,FRIENDLY GREEN SAS,",
     "monto_adjudicado": "$5,599,403.80",
-    "ultima_lectura": "2026-11-28T14:25:14.988892-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.444414-08:00"
   },
   "CFE-0604-CSSAN-0007-2025": {
     "numero": "CFE-0604-CSSAN-0007-2025",
@@ -1770,7 +1770,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NORBERTO TORRES VEA,OLGA LORENA PADILLA GALVAN,",
     "monto_adjudicado": "$396,399.50",
-    "ultima_lectura": "2026-11-28T14:25:15.069091-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.480269-08:00"
   },
   "CFE-0614-CSSAN-0018-2025": {
     "numero": "CFE-0614-CSSAN-0018-2025",
@@ -1779,7 +1779,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "BL DISEÑO Y MANTENIMIENTO EMPRESARIAL SA DE CV,",
     "monto_adjudicado": "$70,109.93",
-    "ultima_lectura": "2026-11-28T14:25:15.123031-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.516309-08:00"
   },
   "CFE-0301-CSSAN-0003-2025": {
     "numero": "CFE-0301-CSSAN-0003-2025",
@@ -1788,7 +1788,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERVICIOS GOLD & GREEN SA DE CV,",
     "monto_adjudicado": "$3,044,190.00",
-    "ultima_lectura": "2026-11-28T14:25:15.178826-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.552372-08:00"
   },
   "CFE-0101-CACON-0033-2025": {
     "numero": "CFE-0101-CACON-0033-2025",
@@ -1797,7 +1797,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$1,786,298.19",
-    "ultima_lectura": "2026-11-28T14:25:02.370722-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.754856-08:00"
   },
   "CFE-0301-CSSAN-0024-2025": {
     "numero": "CFE-0301-CSSAN-0024-2025",
@@ -1806,7 +1806,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RENE RAYMUNDO GUADALUPE OSUNA FUENTES,",
     "monto_adjudicado": "$2,236,000.00",
-    "ultima_lectura": "2026-11-28T14:25:02.286848-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.682933-08:00"
   },
   "CFE-0101-CSSAN-0025-2025": {
     "numero": "CFE-0101-CSSAN-0025-2025",
@@ -1815,7 +1815,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FONKEL MEXICANA SA DE CV,",
     "monto_adjudicado": "$1,397,038.72",
-    "ultima_lectura": "2026-11-28T14:25:02.195102-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.611054-08:00"
   },
   "CFE-0201-CSAAN-0007-2025": {
     "numero": "CFE-0201-CSAAN-0007-2025",
@@ -1824,7 +1824,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GRUPO SILZ SA DE CV,SERGO EQUIPOS Y HERRAMIENTAS SA DE CV,TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,XHITAO SA DE CV,ZURIVE INDUSTRIAL DE MEXICO SA DE CV,",
     "monto_adjudicado": "$3,022,199.05",
-    "ultima_lectura": "2026-11-28T14:25:02.234421-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.646666-08:00"
   },
   "CFE-0201-CSCON-0009-2025": {
     "numero": "CFE-0201-CSCON-0009-2025",
@@ -1833,7 +1833,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "LUIS DANIEL GOMEZ VERDUGO,",
     "monto_adjudicado": "$3,361,094.64",
-    "ultima_lectura": "2026-11-28T14:25:02.071600-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.503280-08:00"
   },
   "CFE-0201-CSSAN-0005-2025": {
     "numero": "CFE-0201-CSSAN-0005-2025",
@@ -1842,7 +1842,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "OMAR HERNANDEZ CAZAREZ,",
     "monto_adjudicado": "$390,000.00",
-    "ultima_lectura": "2026-11-28T14:25:02.113777-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.539171-08:00"
   },
   "CFE-0604-CSAAA-0009-2025": {
     "numero": "CFE-0604-CSAAA-0009-2025",
@@ -1851,7 +1851,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$274,816.80",
-    "ultima_lectura": "2026-11-28T14:25:02.154822-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.574859-08:00"
   },
   "CFE-0051-CSAAN-0001-2025": {
     "numero": "CFE-0051-CSAAN-0001-2025",
@@ -1860,7 +1860,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FENIGIA ZEFER SA DE CV,",
     "monto_adjudicado": "$736,920.00",
-    "ultima_lectura": "2026-11-28T14:25:02.029116-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.467715-08:00"
   },
   "CFE-0201-CSSON-0003-2025": {
     "numero": "CFE-0201-CSSON-0003-2025",
@@ -1869,7 +1869,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARES PROYECTOS Y CONSTRUCCION S DE RL DE CV,",
     "monto_adjudicado": "$1,168,902.94",
-    "ultima_lectura": "2026-11-28T14:25:01.904444-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.359785-08:00"
   },
   "CFE-0301-CSSAN-0026-2025": {
     "numero": "CFE-0301-CSSAN-0026-2025",
@@ -1878,7 +1878,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ESTAFETA MEXICANA SA DE CV,",
     "monto_adjudicado": "$437,226.80",
-    "ultima_lectura": "2026-11-28T14:25:01.944715-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.395838-08:00"
   },
   "CFE-0301-CSSAN-0025-2025": {
     "numero": "CFE-0301-CSSAN-0025-2025",
@@ -1887,7 +1887,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:01.987595-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.431849-08:00"
   },
   "CFE-0201-CSSAN-0006-2025": {
     "numero": "CFE-0201-CSSAN-0006-2025",
@@ -1896,7 +1896,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FREDY ORTEGA PEREZ,HUGO CORTES RANGEL,LEYSON CORP. INDUSTRIAL AND SERVICE SA DE CV,",
     "monto_adjudicado": "$1,352,340.45",
-    "ultima_lectura": "2026-11-28T14:25:01.861438-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.323706-08:00"
   },
   "CFE-0201-CSAAN-0008-2025": {
     "numero": "CFE-0201-CSAAN-0008-2025",
@@ -1905,7 +1905,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FENIGIA ZEFER SA DE CV,",
     "monto_adjudicado": "$634,240.00",
-    "ultima_lectura": "2026-11-28T14:25:01.820177-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.286828-08:00"
   },
   "CFE-0604-CSSAN-0029-2025": {
     "numero": "CFE-0604-CSSAN-0029-2025",
@@ -1914,7 +1914,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "HUGO CORTES RANGEL,",
     "monto_adjudicado": "$1,531,142.60",
-    "ultima_lectura": "2026-11-28T14:25:01.741300-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.215432-08:00"
   },
   "CFE-0604-CSSAN-0028-2025": {
     "numero": "CFE-0604-CSSAN-0028-2025",
@@ -1923,7 +1923,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SOLUCIONES PCIM SA DE CV,",
     "monto_adjudicado": "$162,631.30",
-    "ultima_lectura": "2026-11-28T14:25:01.780819-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.251274-08:00"
   },
   "CFE-0201-CACON-0002-2025": {
     "numero": "CFE-0201-CACON-0002-2025",
@@ -1932,7 +1932,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:01.570954-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.070772-08:00"
   },
   "CFE-0614-CSAAN-0006-2025": {
     "numero": "CFE-0614-CSAAN-0006-2025",
@@ -1941,7 +1941,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERVICIOS INTEGRADOS EN SISTEMAS DE ENFRIAMIENTO SA DE CV,",
     "monto_adjudicado": "$1,037,266.68",
-    "ultima_lectura": "2026-11-28T14:25:01.613298-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.108024-08:00"
   },
   "CFE-0101-CACON-0034-2025": {
     "numero": "CFE-0101-CACON-0034-2025",
@@ -1950,7 +1950,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INGENIERIA ROJO S DE RL DE CV,",
     "monto_adjudicado": "$1,680,002.41",
-    "ultima_lectura": "2026-11-28T14:25:01.658751-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.143259-08:00"
   },
   "CFE-0051-CSSAN-0002-2025": {
     "numero": "CFE-0051-CSSAN-0002-2025",
@@ -1959,7 +1959,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:01.699976-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.179359-08:00"
   },
   "CFE-0201-CSCON-0010-2025": {
     "numero": "CFE-0201-CSCON-0010-2025",
@@ -1968,7 +1968,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RAMLIZ CONSTRUCTORES SA DE CV,",
     "monto_adjudicado": "$2,398,810.60",
-    "ultima_lectura": "2026-11-28T14:25:01.530568-08:00"
+    "ultima_lectura": "2026-11-28T16:18:42.034888-08:00"
   },
   "CFE-0604-ADSAN-0001-2025": {
     "numero": "CFE-0604-ADSAN-0001-2025",
@@ -1977,7 +1977,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:01.366128-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.888878-08:00"
   },
   "CFE-0101-ADCON-0007-2025": {
     "numero": "CFE-0101-ADCON-0007-2025",
@@ -1986,7 +1986,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$95,988.96",
-    "ultima_lectura": "2026-11-28T14:25:01.408362-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.925451-08:00"
   },
   "CFE-0101-ADCON-0006-2025": {
     "numero": "CFE-0101-ADCON-0006-2025",
@@ -1995,7 +1995,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JULIO CESAR PERPULY VALENZUELA,",
     "monto_adjudicado": "$81,255.52",
-    "ultima_lectura": "2026-11-28T14:25:01.448440-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.962935-08:00"
   },
   "CFE-0101-ADCON-0005-2025": {
     "numero": "CFE-0101-ADCON-0005-2025",
@@ -2004,7 +2004,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NEZCO SA DE CV,",
     "monto_adjudicado": "$191,409.90",
-    "ultima_lectura": "2026-11-28T14:25:01.490334-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.999161-08:00"
   },
   "CFE-0101-IRAAN-0001-2025": {
     "numero": "CFE-0101-IRAAN-0001-2025",
@@ -2013,7 +2013,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MACRO DISTRIBUIDORA ELECTRICA MRJ SA DE CV,",
     "monto_adjudicado": "$1,382,261.76",
-    "ultima_lectura": "2026-11-28T14:25:01.285371-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.817256-08:00"
   },
   "CFE-0201-CSCON-0011-2025": {
     "numero": "CFE-0201-CSCON-0011-2025",
@@ -2022,7 +2022,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONCRETOS Y OBRAS BAJA S DE RL DE CV,",
     "monto_adjudicado": "$4,428,280.27",
-    "ultima_lectura": "2026-11-28T14:25:01.325412-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.852729-08:00"
   },
   "CFE-0604-ADSAN-0002-2025": {
     "numero": "CFE-0604-ADSAN-0002-2025",
@@ -2031,7 +2031,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:01.162052-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.710581-08:00"
   },
   "CFE-0301-CSSAN-0027-2025": {
     "numero": "CFE-0301-CSSAN-0027-2025",
@@ -2040,7 +2040,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JESUS ARIEL PRIETO ORDOÑEZ,",
     "monto_adjudicado": "$337,000.00",
-    "ultima_lectura": "2026-11-28T14:25:01.200495-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.746072-08:00"
   },
   "CFE-0201-CACON-0003-2025": {
     "numero": "CFE-0201-CACON-0003-2025",
@@ -2049,7 +2049,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:01.242475-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.781567-08:00"
   },
   "CFE-0604-ADSAN-0003-2025": {
     "numero": "CFE-0604-ADSAN-0003-2025",
@@ -2058,7 +2058,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MAINTENANCE AND ASSET CARE S DE RL DE CV,",
     "monto_adjudicado": "$1,213,550.91",
-    "ultima_lectura": "2026-11-28T14:25:01.122291-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.675080-08:00"
   },
   "CFE-0051-CSSAN-0003-2025": {
     "numero": "CFE-0051-CSSAN-0003-2025",
@@ -2067,7 +2067,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GORGONIO RUIZ CAMPOS,",
     "monto_adjudicado": "$250,000.00",
-    "ultima_lectura": "2026-11-28T14:25:00.913794-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.495708-08:00"
   },
   "CFE-0101-CSAAA-0010-2025": {
     "numero": "CFE-0101-CSAAA-0010-2025",
@@ -2076,7 +2076,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PRODUCTOS DIELECTRICOS Y HERRAMIENTAS SA DE CV,",
     "monto_adjudicado": "$4,090,575.00",
-    "ultima_lectura": "2026-11-28T14:25:00.954293-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.532107-08:00"
   },
   "CFE-0101-ADAAN-0001-2025": {
     "numero": "CFE-0101-ADAAN-0001-2025",
@@ -2085,7 +2085,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SUMINISTROS MEXICANOS TECNICOS S DE RL DE CV,",
     "monto_adjudicado": "$1,218,240.00",
-    "ultima_lectura": "2026-11-28T14:25:00.997987-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.568012-08:00"
   },
   "CFE-0201-CSCON-0013-2025": {
     "numero": "CFE-0201-CSCON-0013-2025",
@@ -2094,7 +2094,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "HT INGENIERIA DEL NOROESTE SA DE CV,",
     "monto_adjudicado": "$2,682,269.50",
-    "ultima_lectura": "2026-11-28T14:25:01.038021-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.603783-08:00"
   },
   "CFE-0201-CSCON-0012-2025": {
     "numero": "CFE-0201-CSCON-0012-2025",
@@ -2103,7 +2103,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$4,200,315.64",
-    "ultima_lectura": "2026-11-28T14:25:01.080738-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.639506-08:00"
   },
   "CFE-0614-CSSAN-0031-2025": {
     "numero": "CFE-0614-CSSAN-0031-2025",
@@ -2112,7 +2112,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "BAVAL SERVICIOS AMBIENTALES RECIKLAN SA DE CV,",
     "monto_adjudicado": "$68,317.40",
-    "ultima_lectura": "2026-11-28T14:25:00.874970-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.459490-08:00"
   },
   "CFE-0101-CACON-0035-2025": {
     "numero": "CFE-0101-CACON-0035-2025",
@@ -2121,7 +2121,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRANCISCO COTA OLACHEA,",
     "monto_adjudicado": "$1,680,969.44",
-    "ultima_lectura": "2026-11-28T14:25:00.834433-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.423274-08:00"
   },
   "CFE-0614-CSSAN-0032-2025": {
     "numero": "CFE-0614-CSSAN-0032-2025",
@@ -2130,7 +2130,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "TURBOMAQUINAS SA DE CV,",
     "monto_adjudicado": "$2,628,281.60",
-    "ultima_lectura": "2026-11-28T14:25:00.756738-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.350007-08:00"
   },
   "CFE-0051-CSSAN-0004-2025": {
     "numero": "CFE-0051-CSSAN-0004-2025",
@@ -2139,7 +2139,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GORGONIO RUIZ CAMPOS,",
     "monto_adjudicado": "$250,000.00",
-    "ultima_lectura": "2026-11-28T14:25:00.795613-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.386648-08:00"
   },
   "CFE-0201-CSAAN-0009-2025": {
     "numero": "CFE-0201-CSAAN-0009-2025",
@@ -2148,7 +2148,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DRECOMT SA DE CV,",
     "monto_adjudicado": "$5,228,997.00",
-    "ultima_lectura": "2026-11-28T14:25:00.670745-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.278111-08:00"
   },
   "CFE-0614-CSAAA-0015-2025": {
     "numero": "CFE-0614-CSAAA-0015-2025",
@@ -2157,7 +2157,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:00.713101-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.314259-08:00"
   },
   "CFE-0301-CSSAN-0028-2025": {
     "numero": "CFE-0301-CSSAN-0028-2025",
@@ -2166,7 +2166,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:00.628302-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.242332-08:00"
   },
   "CFE-0101-CACON-0036-2025": {
     "numero": "CFE-0101-CACON-0036-2025",
@@ -2175,7 +2175,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "TRANS MOTOR DE ORIENTE SA DE CV,",
     "monto_adjudicado": "$825,618.76",
-    "ultima_lectura": "2026-11-28T14:25:00.587018-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.206097-08:00"
   },
   "CFE-0604-CSAAN-0014-2025": {
     "numero": "CFE-0604-CSAAN-0014-2025",
@@ -2184,7 +2184,7 @@
     "estado": "Cancelado",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:00.548078-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.167135-08:00"
   },
   "CFE-0051-CSAAN-0002-2025": {
     "numero": "CFE-0051-CSAAN-0002-2025",
@@ -2193,7 +2193,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DISTRIBUIDORA DAGAL SA DE CV,",
     "monto_adjudicado": "$229,971.00",
-    "ultima_lectura": "2026-11-28T14:25:00.509386-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.131200-08:00"
   },
   "CFE-0604-CSAAA-0010-2025": {
     "numero": "CFE-0604-CSAAA-0010-2025",
@@ -2202,7 +2202,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "K E N T H O QUIMICA DE MONTERREY SA DE CV,",
     "monto_adjudicado": "$40,982.04",
-    "ultima_lectura": "2026-11-28T14:25:00.428352-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.059214-08:00"
   },
   "CFE-0101-ADSAN-0001-2025": {
     "numero": "CFE-0101-ADSAN-0001-2025",
@@ -2211,7 +2211,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "HANZ WALTER ALVAREZ HUERTA,",
     "monto_adjudicado": "$557,000.00",
-    "ultima_lectura": "2026-11-28T14:25:00.468026-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.095400-08:00"
   },
   "CFE-0101-CSSAN-0027-2025": {
     "numero": "CFE-0101-CSSAN-0027-2025",
@@ -2220,7 +2220,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:00.305999-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.950667-08:00"
   },
   "CFE-0201-CSCON-0014-2025": {
     "numero": "CFE-0201-CSCON-0014-2025",
@@ -2229,7 +2229,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$4,231,053.18",
-    "ultima_lectura": "2026-11-28T14:25:00.348157-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.986985-08:00"
   },
   "CFE-0604-CSAAN-0015-2025": {
     "numero": "CFE-0604-CSAAN-0015-2025",
@@ -2238,7 +2238,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARIA CECILIA CUENCA CALPE,",
     "monto_adjudicado": "$1,574,987.12",
-    "ultima_lectura": "2026-11-28T14:25:00.387127-08:00"
+    "ultima_lectura": "2026-11-28T16:18:41.023147-08:00"
   },
   "CFE-0604-CSSAN-0032-2025": {
     "numero": "CFE-0604-CSSAN-0032-2025",
@@ -2247,7 +2247,7 @@
     "estado": "Cancelado",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:00.183667-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.843730-08:00"
   },
   "CFE-0604-CSSAN-0031-2025": {
     "numero": "CFE-0604-CSSAN-0031-2025",
@@ -2256,7 +2256,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "OLAGUE ELECTROMECHANICS & TURBINE SUPPORT SA DE CV,",
     "monto_adjudicado": "$3,293,012.70",
-    "ultima_lectura": "2026-11-28T14:25:00.227180-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.879705-08:00"
   },
   "CFE-0604-CSSAN-0030-2025": {
     "numero": "CFE-0604-CSSAN-0030-2025",
@@ -2265,7 +2265,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "LERMA ELECTRICAL MOTORS SA DE CV,",
     "monto_adjudicado": "$2,839,737.60",
-    "ultima_lectura": "2026-11-28T14:25:00.267074-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.915075-08:00"
   },
   "CFE-0604-CSSAA-0003-2025": {
     "numero": "CFE-0604-CSSAA-0003-2025",
@@ -2274,7 +2274,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$1,583,849.46",
-    "ultima_lectura": "2026-11-28T14:25:00.143827-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.807659-08:00"
   },
   "CFE-0604-CSAAN-0016-2025": {
     "numero": "CFE-0604-CSAAN-0016-2025",
@@ -2283,7 +2283,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "WILCOX MACHINE CO. MEXICO SA DE CV,",
     "monto_adjudicado": "$809,129.72",
-    "ultima_lectura": "2026-11-28T14:25:00.103144-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.770821-08:00"
   },
   "CFE-0604-CSCON-0004-2025": {
     "numero": "CFE-0604-CSCON-0004-2025",
@@ -2292,7 +2292,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FASEI-INTECH S DE RL DE CV,",
     "monto_adjudicado": "$2,979,194.56",
-    "ultima_lectura": "2026-11-28T14:25:00.021465-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.698874-08:00"
   },
   "CFE-0201-CSCON-0015-2025": {
     "numero": "CFE-0201-CSCON-0015-2025",
@@ -2301,7 +2301,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONCRETOS Y OBRAS BAJA S DE RL DE CV,",
     "monto_adjudicado": "$2,754,240.00",
-    "ultima_lectura": "2026-11-28T14:25:00.062049-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.734749-08:00"
   },
   "CFE-0201-CSSAN-0007-2025": {
     "numero": "CFE-0201-CSSAN-0007-2025",
@@ -2310,7 +2310,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INDUSTRIAS SELECCTRIC SA DE CV,JESUS RAMON SALAZAR GARCIA,",
     "monto_adjudicado": "$5,970,000.00",
-    "ultima_lectura": "2026-11-28T14:24:59.894563-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.589800-08:00"
   },
   "CFE-0101-CACON-0037-2025": {
     "numero": "CFE-0101-CACON-0037-2025",
@@ -2319,7 +2319,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SIE2004136L1/HIN151117MG3 - STEAMTECH INGENIERIA Y EFICIENCIA S DE RL DE CV,",
     "monto_adjudicado": "$506,731.50",
-    "ultima_lectura": "2026-11-28T14:24:59.935101-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.625379-08:00"
   },
   "CFE-0604-CSSAN-0033-2025": {
     "numero": "CFE-0604-CSSAN-0033-2025",
@@ -2328,7 +2328,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ENDRESS + HAUSER MEXICO SA DE CV,",
     "monto_adjudicado": "$225,013.60",
-    "ultima_lectura": "2026-11-28T14:24:59.980434-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.661582-08:00"
   },
   "CFE-0614-CSAAA-0017-2025": {
     "numero": "CFE-0614-CSAAA-0017-2025",
@@ -2337,7 +2337,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INTEGRADORA DE SERVICIOS Y ADQUISICIONES DE MEXICO SA DE CV,",
     "monto_adjudicado": "$152,838.91",
-    "ultima_lectura": "2026-11-28T14:24:59.773338-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.459924-08:00"
   },
   "CFE-0614-CSAAA-0016-2025": {
     "numero": "CFE-0614-CSAAA-0016-2025",
@@ -2346,7 +2346,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DISTRIBUCIONES TECNOLOGICAS INDUSTRIALES Y SERVICIOS SA DE CV,",
     "monto_adjudicado": "$240,035.66",
-    "ultima_lectura": "2026-11-28T14:24:59.814231-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.518647-08:00"
   },
   "CFE-0614-CSAAN-0007-2025": {
     "numero": "CFE-0614-CSAAN-0007-2025",
@@ -2355,7 +2355,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:59.854345-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.554218-08:00"
   },
   "CFE-0301-CSAAN-0005-2025": {
     "numero": "CFE-0301-CSAAN-0005-2025",
@@ -2364,7 +2364,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$114,076.25",
-    "ultima_lectura": "2026-11-28T14:24:59.701374-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.423631-08:00"
   },
   "CFE-0101-CACON-0038-2025": {
     "numero": "CFE-0101-CACON-0038-2025",
@@ -2373,7 +2373,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RAMLIZ CONSTRUCTORES SA DE CV,",
     "monto_adjudicado": "$686,737.96",
-    "ultima_lectura": "2026-11-28T14:24:59.658578-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.386239-08:00"
   },
   "CFE-0101-ADSAN-0002-2025": {
     "numero": "CFE-0101-ADSAN-0002-2025",
@@ -2382,7 +2382,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ENERGIA Y CONFORT DEL NOROESTE S DE RL DE CV,IRIS SUSANA IBARRA BIBIANO,JORGE ALFREDO MARTINEZ GONZALEZ,MA. DEL SOCORRO LOZANO AGUILAR,",
     "monto_adjudicado": "$2,199,603.35",
-    "ultima_lectura": "2026-11-28T14:24:59.498740-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.238655-08:00"
   },
   "CFE-0301-CSSAN-0029-2025": {
     "numero": "CFE-0301-CSSAN-0029-2025",
@@ -2391,7 +2391,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:59.537929-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.275616-08:00"
   },
   "CFE-0604-CSSAN-0034-2025": {
     "numero": "CFE-0604-CSSAN-0034-2025",
@@ -2400,7 +2400,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RAMON REGALADO CASTORENA,",
     "monto_adjudicado": "$2,675,559.60",
-    "ultima_lectura": "2026-11-28T14:24:59.577513-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.312104-08:00"
   },
   "CFE-0101-CSAAN-0021-2025": {
     "numero": "CFE-0101-CSAAN-0021-2025",
@@ -2409,7 +2409,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "HANZ WALTER ALVAREZ HUERTA,",
     "monto_adjudicado": "$122,100.00",
-    "ultima_lectura": "2026-11-28T14:24:59.617182-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.349185-08:00"
   },
   "CFE-0101-CACON-0039-2025": {
     "numero": "CFE-0101-CACON-0039-2025",
@@ -2418,7 +2418,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ASESORIAS ELECTRICAS DE BAJA CALIFORNIA SUR SA DE CV,",
     "monto_adjudicado": "$315,136.85",
-    "ultima_lectura": "2026-11-28T14:24:59.416752-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.165936-08:00"
   },
   "CFE-0301-CSAAA-0009-2025": {
     "numero": "CFE-0301-CSAAA-0009-2025",
@@ -2427,7 +2427,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "HENKI IX DISTRIBUCIONES SA DE CV,",
     "monto_adjudicado": "$549,943.16",
-    "ultima_lectura": "2026-11-28T14:24:59.458338-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.203109-08:00"
   },
   "CFE-0101-CSSAN-0029-2025": {
     "numero": "CFE-0101-CSSAN-0029-2025",
@@ -2436,7 +2436,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:59.375211-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.130178-08:00"
   },
   "CFE-0101-CSAAA-0011-2025": {
     "numero": "CFE-0101-CSAAA-0011-2025",
@@ -2445,7 +2445,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ABEL ALEJANDRO CABRERA RODRIGUEZ,",
     "monto_adjudicado": "$116,595.00",
-    "ultima_lectura": "2026-11-28T14:24:59.292378-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.058410-08:00"
   },
   "CFE-0614-CSAAA-0018-2025": {
     "numero": "CFE-0614-CSAAA-0018-2025",
@@ -2454,7 +2454,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:59.333290-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.094276-08:00"
   },
   "CFE-0301-CSAAN-0006-2025": {
     "numero": "CFE-0301-CSAAN-0006-2025",
@@ -2463,7 +2463,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:59.082834-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.878743-08:00"
   },
   "CFE-0301-CSAAA-0010-2025": {
     "numero": "CFE-0301-CSAAA-0010-2025",
@@ -2472,7 +2472,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:59.124871-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.914408-08:00"
   },
   "CFE-0604-CSSAN-0035-2025": {
     "numero": "CFE-0604-CSSAN-0035-2025",
@@ -2481,7 +2481,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "TURBOALEACIONES SA DE CV,",
     "monto_adjudicado": "$1,149,987.27",
-    "ultima_lectura": "2026-11-28T14:24:59.166403-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.950845-08:00"
   },
   "CFE-0101-ADCON-0008-2025": {
     "numero": "CFE-0101-ADCON-0008-2025",
@@ -2490,7 +2490,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NAPTECH SOLUCIONES ELECTROMECANICAS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$307,817.37",
-    "ultima_lectura": "2026-11-28T14:24:59.210243-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.987233-08:00"
   },
   "CFE-0614-CSAAN-0008-2025": {
     "numero": "CFE-0614-CSAAN-0008-2025",
@@ -2499,7 +2499,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "VIMA SUMINISTROS INDUSTRIALES SA DE CV,ESSENSTIALWEAR SAS DE CV,",
     "monto_adjudicado": "$661,197.40",
-    "ultima_lectura": "2026-11-28T14:24:59.250900-08:00"
+    "ultima_lectura": "2026-11-28T16:18:40.023011-08:00"
   },
   "CFE-0101-CSSAN-0030-2025": {
     "numero": "CFE-0101-CSSAN-0030-2025",
@@ -2508,7 +2508,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ZULEMA ELVIRA DOMINGUEZ VERDUGO,",
     "monto_adjudicado": "$448,000.00",
-    "ultima_lectura": "2026-11-28T14:24:59.000881-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.807041-08:00"
   },
   "CFE-0101-CSAAN-0017-2025": {
     "numero": "CFE-0101-CSAAN-0017-2025",
@@ -2517,7 +2517,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:59.041636-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.842793-08:00"
   },
   "CFE-0604-CSSAN-0036-2025": {
     "numero": "CFE-0604-CSSAN-0036-2025",
@@ -2526,7 +2526,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:58.960869-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.770658-08:00"
   },
   "CFE-0614-CSAAN-0009-2025": {
     "numero": "CFE-0614-CSAAN-0009-2025",
@@ -2535,7 +2535,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RICARDO FLORES MENDOZA,TUBERIAS Y SISTEMAS DE ENERGIA EN GAS NATURAL DEL NOROESTE S DE,EQUIPOS TERMOMECANICOS SA DE CV,",
     "monto_adjudicado": "$1,584,926.70",
-    "ultima_lectura": "2026-11-28T14:24:58.917653-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.734546-08:00"
   },
   "CFE-0614-CSCON-0001-2025": {
     "numero": "CFE-0614-CSCON-0001-2025",
@@ -2544,7 +2544,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IAR091228FA2/JCO071213J46 - INGENIERIA ARGUZ SA DE CV,",
     "monto_adjudicado": "$1,551,760.56",
-    "ultima_lectura": "2026-11-28T14:24:58.877288-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.697196-08:00"
   },
   "CFE-0301-CSAAN-0007-2025": {
     "numero": "CFE-0301-CSAAN-0007-2025",
@@ -2553,7 +2553,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MAKORP SA DE CV,ROXANA ALFARO VALENCIA,",
     "monto_adjudicado": "$415,508.38",
-    "ultima_lectura": "2026-11-28T14:24:58.835598-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.659824-08:00"
   },
   "CFE-0051-CSSAN-0005-2025": {
     "numero": "CFE-0051-CSSAN-0005-2025",
@@ -2562,7 +2562,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "LABORATORIOS ABC QUIMICA INVESTIGACION Y ANALISIS SA DE CV,",
     "monto_adjudicado": "$1,589,792.70",
-    "ultima_lectura": "2026-11-28T14:24:58.794932-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.622831-08:00"
   },
   "CFE-0101-CSAAN-0022-2025": {
     "numero": "CFE-0101-CSAAN-0022-2025",
@@ -2571,7 +2571,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMPAÑIA NACIONAL DE HERRAJES ELECTRICOS SA DE CV,DISTRIBUCIONES CANTILEVER S DE RL DE CV,FG MANUFACTURING SERVICES S DE RL DE CV,INDUSTRIA REAL SA DE CV,POWERTRUSION DE MEXICO SA DE CV,",
     "monto_adjudicado": "$5,187,238.22",
-    "ultima_lectura": "2026-11-28T14:24:58.753268-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.585796-08:00"
   },
   "CFE-0201-CSSAN-0008-2025": {
     "numero": "CFE-0201-CSSAN-0008-2025",
@@ -2580,7 +2580,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IRWING ALFREDO RODRIGUEZ LOPEZ,",
     "monto_adjudicado": "$5,197,440.00",
-    "ultima_lectura": "2026-11-28T14:24:58.712611-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.546535-08:00"
   },
   "CFE-0101-ADSAN-0003-2025": {
     "numero": "CFE-0101-ADSAN-0003-2025",
@@ -2589,7 +2589,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARTIN MAGDALENO ALONSO BARRERA,",
     "monto_adjudicado": "$606,515.89",
-    "ultima_lectura": "2026-11-28T14:24:58.669954-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.510481-08:00"
   },
   "CFE-0101-CSSAN-0031-2025": {
     "numero": "CFE-0101-CSSAN-0031-2025",
@@ -2598,7 +2598,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:58.628546-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.474106-08:00"
   },
   "CFE-0101-CSSAN-0032-2025": {
     "numero": "CFE-0101-CSSAN-0032-2025",
@@ -2607,7 +2607,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IDALI MARRON VILLARRUEL,",
     "monto_adjudicado": "$700,000.00",
-    "ultima_lectura": "2026-11-28T14:24:58.587345-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.438176-08:00"
   },
   "CFE-0604-CSCON-0005-2025": {
     "numero": "CFE-0604-CSCON-0005-2025",
@@ -2616,7 +2616,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FASEI-INTECH S DE RL DE CV,",
     "monto_adjudicado": "$1,949,639.94",
-    "ultima_lectura": "2026-11-28T14:24:58.506288-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.365868-08:00"
   },
   "CFE-0201-CSCON-0016-2025": {
     "numero": "CFE-0201-CSCON-0016-2025",
@@ -2625,7 +2625,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "HT INGENIERIA DEL NOROESTE SA DE CV,",
     "monto_adjudicado": "$5,088,638.70",
-    "ultima_lectura": "2026-11-28T14:24:58.546608-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.402282-08:00"
   },
   "CFE-0201-CSCON-0017-2025": {
     "numero": "CFE-0201-CSCON-0017-2025",
@@ -2634,7 +2634,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONCRETOS Y OBRAS BAJA S DE RL DE CV,",
     "monto_adjudicado": "$1,381,914.80",
-    "ultima_lectura": "2026-11-28T14:24:58.467338-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.330212-08:00"
   },
   "CFE-0028-CSCON-0001-2025": {
     "numero": "CFE-0028-CSCON-0001-2025",
@@ -2643,7 +2643,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IMA-NIP SA DE CV,",
     "monto_adjudicado": "$489,541.79",
-    "ultima_lectura": "2026-11-28T14:24:58.383287-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.258399-08:00"
   },
   "CFE-0604-CSSAN-0037-2025": {
     "numero": "CFE-0604-CSSAN-0037-2025",
@@ -2652,7 +2652,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE B C S DE RL DE CV,",
     "monto_adjudicado": "$2,097,750.00",
-    "ultima_lectura": "2026-11-28T14:24:58.426922-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.294496-08:00"
   },
   "CFE-0201-CSCON-0018-2025": {
     "numero": "CFE-0201-CSCON-0018-2025",
@@ -2661,7 +2661,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONCRETOS Y OBRAS BAJA S DE RL DE CV,",
     "monto_adjudicado": "$5,478,599.56",
-    "ultima_lectura": "2026-11-28T14:24:58.344151-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.222546-08:00"
   },
   "CFE-0101-CSSAN-0035-2025": {
     "numero": "CFE-0101-CSSAN-0035-2025",
@@ -2670,7 +2670,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INTERNATIONAL DE BAJA CALIFORNIA SA DE CV,JOSE BRANDON LOBO RIVAS,MC 300 BAJA S DE RL DE CV,",
     "monto_adjudicado": "$5,100,000.00",
-    "ultima_lectura": "2026-11-28T14:24:58.260031-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.148911-08:00"
   },
   "CFE-0201-CSSAN-0009-2025": {
     "numero": "CFE-0201-CSSAN-0009-2025",
@@ -2679,7 +2679,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SCHWEITZER ENGINEERING LABORATORIES SA DE CV,",
     "monto_adjudicado": "$1,546,273.08",
-    "ultima_lectura": "2026-11-28T14:24:58.303048-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.186415-08:00"
   },
   "CFE-0604-CSSAN-0038-2025": {
     "numero": "CFE-0604-CSSAN-0038-2025",
@@ -2688,7 +2688,7 @@
     "estado": "Cancelado",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:58.219692-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.113337-08:00"
   },
   "CFE-0604-CSSAN-0039-2025": {
     "numero": "CFE-0604-CSSAN-0039-2025",
@@ -2697,7 +2697,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MAQUINADOS HEMAQ BAJA S DE RL DE CV,",
     "monto_adjudicado": "$827,400.00",
-    "ultima_lectura": "2026-11-28T14:24:58.178064-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.077309-08:00"
   },
   "CFE-0101-CSSAN-0034-2025": {
     "numero": "CFE-0101-CSSAN-0034-2025",
@@ -2706,7 +2706,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ENERGY SOLUTIONS SA DE CV,",
     "monto_adjudicado": "$7,923,110.00",
-    "ultima_lectura": "2026-11-28T14:24:58.135715-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.041101-08:00"
   },
   "CFE-0101-ADAAN-0002-2025": {
     "numero": "CFE-0101-ADAAN-0002-2025",
@@ -2715,7 +2715,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:58.093631-08:00"
+    "ultima_lectura": "2026-11-28T16:18:39.005466-08:00"
   },
   "CFE-0101-ADSAN-0005-2025": {
     "numero": "CFE-0101-ADSAN-0005-2025",
@@ -2724,7 +2724,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JESUS ARIEL PRIETO ORDOÑEZ,",
     "monto_adjudicado": "$106,727.33",
-    "ultima_lectura": "2026-11-28T14:24:58.052814-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.969594-08:00"
   },
   "CFE-0301-CSAAN-0008-2025": {
     "numero": "CFE-0301-CSAAN-0008-2025",
@@ -2733,7 +2733,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "HENKI IX DISTRIBUCIONES SA DE CV,",
     "monto_adjudicado": "$93,750.00",
-    "ultima_lectura": "2026-11-28T14:24:58.012875-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.933877-08:00"
   },
   "CFE-0101-ADSAN-0004-2025": {
     "numero": "CFE-0101-ADSAN-0004-2025",
@@ -2742,7 +2742,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JESUS ARIEL PRIETO ORDOÑEZ,",
     "monto_adjudicado": "$304,793.82",
-    "ultima_lectura": "2026-11-28T14:24:57.972332-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.897995-08:00"
   },
   "CFE-0604-CSAAN-0017-2025": {
     "numero": "CFE-0604-CSAAN-0017-2025",
@@ -2751,7 +2751,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCTORA INNOVADORA DEL NOROESTE SA DE CV,P&R INDUSTRIAL S DE RL DE CV,FERNAN CICERON ALFARO HERNANDEZ,FERRETERIA POPULAR DEL NORTE SA DE CV,PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,VICTOR ADAN SANCHEZ MENDEZ,XHITAO SA DE CV,",
     "monto_adjudicado": "$2,687,766.05",
-    "ultima_lectura": "2026-11-28T14:24:57.889373-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.823444-08:00"
   },
   "CFE-0301-CSAAN-0009-2025": {
     "numero": "CFE-0301-CSAAN-0009-2025",
@@ -2760,7 +2760,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MAKORP SA DE CV,MARIA CECILIA CUENCA CALPE,",
     "monto_adjudicado": "$64,636.01",
-    "ultima_lectura": "2026-11-28T14:24:57.930366-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.861200-08:00"
   },
   "CFE-0101-CSAAA-0013-2025": {
     "numero": "CFE-0101-CSAAA-0013-2025",
@@ -2769,7 +2769,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:57.806122-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.748253-08:00"
   },
   "CFE-0101-CSAAA-0012-2025": {
     "numero": "CFE-0101-CSAAA-0012-2025",
@@ -2778,7 +2778,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "BL DISEÑO Y MANTENIMIENTO EMPRESARIAL SA DE CV,COMERCIALIZADORA PROAR DEL PACIFICO S DE RL DE CV,MAKORP SA DE CV,MARIA CECILIA CUENCA CALPE,PROVEEDORA DEL ESTADO SA DE CV,SEGURIDAD PRIVADA ADECO DE OCCIDENTE SA DE CV,SERVNOR SA DE CV,",
     "monto_adjudicado": "$2,995,561.08",
-    "ultima_lectura": "2026-11-28T14:24:57.847536-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.784826-08:00"
   },
   "CFE-0101-CSSAN-0033-2025": {
     "numero": "CFE-0101-CSSAN-0033-2025",
@@ -2787,7 +2787,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CRISTINA LUNA AVILA,",
     "monto_adjudicado": "$914,792.00",
-    "ultima_lectura": "2026-11-28T14:24:57.764476-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.711549-08:00"
   },
   "CFE-0101-CSAAN-0024-2025": {
     "numero": "CFE-0101-CSAAN-0024-2025",
@@ -2796,7 +2796,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ARMANDINA VALENZUELA VEGA,OPERADORA RIO COLORADO S DE RL DE CV,",
     "monto_adjudicado": "$528,360.00",
-    "ultima_lectura": "2026-11-28T14:24:57.723655-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.676086-08:00"
   },
   "CFE-0101-CSAAN-0023-2025": {
     "numero": "CFE-0101-CSAAN-0023-2025",
@@ -2805,7 +2805,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IGSA SA DE CV,",
     "monto_adjudicado": "$6,873,115.20",
-    "ultima_lectura": "2026-11-28T14:24:57.681571-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.639942-08:00"
   },
   "CFE-0101-CSSAN-0036-2025": {
     "numero": "CFE-0101-CSSAN-0036-2025",
@@ -2814,7 +2814,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JESUS ARIEL PRIETO ORDOÑEZ,",
     "monto_adjudicado": "$2,500,000.00",
-    "ultima_lectura": "2026-11-28T14:24:57.641659-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.603257-08:00"
   },
   "CFE-0101-ADSAN-0007-2025": {
     "numero": "CFE-0101-ADSAN-0007-2025",
@@ -2823,7 +2823,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARTIN MAGDALENO ALONSO BARRERA,NEZCO SA DE CV,",
     "monto_adjudicado": "$1,500,000.00",
-    "ultima_lectura": "2026-11-28T14:24:57.600401-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.565805-08:00"
   },
   "CFE-0101-CSAAN-0025-2025": {
     "numero": "CFE-0101-CSAAN-0025-2025",
@@ -2832,7 +2832,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DIANA GUTIERREZ CASAÑAS,FERRELEX DE MEXICO SA DE CV,GOLDIE AUTHENTIC 2695 SAS DE CV,NIKSERVI SA DE CV,PLASTICOS DEL GOLFO SUR SA DE CV,RAYHSA VALLEJO SA DE CV,SERGO EQUIPOS Y HERRAMIENTAS SA DE CV,",
     "monto_adjudicado": "$2,000,941.98",
-    "ultima_lectura": "2026-11-28T14:24:57.511057-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.488444-08:00"
   },
   "CFE-0101-CSAAA-0014-2025": {
     "numero": "CFE-0101-CSAAA-0014-2025",
@@ -2841,7 +2841,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMPUPROVEEDORES SA DE CV,ENERBATERY SA DE CV,SUMIPAC DISTRIBUCION SA DE CV,",
     "monto_adjudicado": "$220,913.00",
-    "ultima_lectura": "2026-11-28T14:24:57.555569-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.528244-08:00"
   },
   "CFE-0101-CSSAN-0037-2025": {
     "numero": "CFE-0101-CSSAN-0037-2025",
@@ -2850,7 +2850,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORA DE SERVICIOS HIDALGOLOZ SA DE CV,",
     "monto_adjudicado": "$1,286,360.00",
-    "ultima_lectura": "2026-11-28T14:24:57.468670-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.450898-08:00"
   },
   "CFE-0101-ADCON-0012-2025": {
     "numero": "CFE-0101-ADCON-0012-2025",
@@ -2859,7 +2859,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JORGE ALFREDO MARTINEZ GONZALEZ,",
     "monto_adjudicado": "$390,081.25",
-    "ultima_lectura": "2026-11-28T14:24:57.255346-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.261919-08:00"
   },
   "CFE-0101-ADCON-0011-2025": {
     "numero": "CFE-0101-ADCON-0011-2025",
@@ -2868,7 +2868,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IRIS SUSANA IBARRA BIBIANO,",
     "monto_adjudicado": "$1,074,859.86",
-    "ultima_lectura": "2026-11-28T14:24:57.299304-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.298900-08:00"
   },
   "CFE-0101-ADCON-0010-2025": {
     "numero": "CFE-0101-ADCON-0010-2025",
@@ -2877,7 +2877,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NAPTECH SOLUCIONES ELECTROMECANICAS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$413,246.34",
-    "ultima_lectura": "2026-11-28T14:24:57.342701-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.334844-08:00"
   },
   "CFE-0101-ADCON-0009-2025": {
     "numero": "CFE-0101-ADCON-0009-2025",
@@ -2886,7 +2886,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRALTA CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$434,483.03",
-    "ultima_lectura": "2026-11-28T14:24:57.385019-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.371912-08:00"
   },
   "CFE-0101-CSAAA-0009-2025": {
     "numero": "CFE-0101-CSAAA-0009-2025",
@@ -2895,7 +2895,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FENIGIA ZEFER SA DE CV,INTEGRADORA DE SERVICIOS Y ADQUISICIONES DE MEXICO SA DE CV,MARIO RAMON DIAZ DE LA VEGA HERNANDEZ,",
     "monto_adjudicado": "$4,185,946.16",
-    "ultima_lectura": "2026-11-28T14:24:57.426393-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.413824-08:00"
   },
   "CFE-0101-ADCON-0020-2025": {
     "numero": "CFE-0101-ADCON-0020-2025",
@@ -2904,7 +2904,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NAPTECH SOLUCIONES ELECTROMECANICAS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$215,868.29",
-    "ultima_lectura": "2026-11-28T14:24:53.283646-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.509374-08:00"
   },
   "CFE-0101-ADCON-0019-2025": {
     "numero": "CFE-0101-ADCON-0019-2025",
@@ -2913,7 +2913,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MR ENERGY MANAGER S DE RL DE CV,",
     "monto_adjudicado": "$231,750.51",
-    "ultima_lectura": "2026-11-28T14:24:53.335536-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.545164-08:00"
   },
   "CFE-0101-ADCON-0018-2025": {
     "numero": "CFE-0101-ADCON-0018-2025",
@@ -2922,7 +2922,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ABRAHAM ESTRADA VEGA,",
     "monto_adjudicado": "$146,348.56",
-    "ultima_lectura": "2026-11-28T14:24:53.391607-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.581414-08:00"
   },
   "CFE-0101-ADCON-0017-2025": {
     "numero": "CFE-0101-ADCON-0017-2025",
@@ -2931,7 +2931,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$965,679.59",
-    "ultima_lectura": "2026-11-28T14:24:53.433820-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.617479-08:00"
   },
   "CFE-0101-ADCON-0016-2025": {
     "numero": "CFE-0101-ADCON-0016-2025",
@@ -2940,7 +2940,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ASESORIAS ELECTRICAS DE BAJA CALIFORNIA SUR SA DE CV,",
     "monto_adjudicado": "$1,304,814.55",
-    "ultima_lectura": "2026-11-28T14:24:53.474477-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.654027-08:00"
   },
   "CFE-0101-ADCON-0015-2025": {
     "numero": "CFE-0101-ADCON-0015-2025",
@@ -2949,7 +2949,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CONSTRUCTORA ELECTRICA KOTKOFF SA DE CV,",
     "monto_adjudicado": "$311,270.96",
-    "ultima_lectura": "2026-11-28T14:24:53.515038-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.689630-08:00"
   },
   "CFE-0101-ADCON-0014-2025": {
     "numero": "CFE-0101-ADCON-0014-2025",
@@ -2958,7 +2958,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ABRAHAM ESTRADA VEGA,",
     "monto_adjudicado": "$266,993.25",
-    "ultima_lectura": "2026-11-28T14:24:57.172561-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.188743-08:00"
   },
   "CFE-0101-ADCON-0013-2025": {
     "numero": "CFE-0101-ADCON-0013-2025",
@@ -2967,7 +2967,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MA. DEL SOCORRO LOZANO AGUILAR,",
     "monto_adjudicado": "$707,564.44",
-    "ultima_lectura": "2026-11-28T14:24:57.214702-08:00"
+    "ultima_lectura": "2026-11-28T16:18:38.225129-08:00"
   },
   "CFE-0101-ADAAN-0004-2025": {
     "numero": "CFE-0101-ADAAN-0004-2025",
@@ -2976,7 +2976,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "LUCIA EDITH RAMIREZ VALENZUELA,",
     "monto_adjudicado": "$195,765.00",
-    "ultima_lectura": "2026-11-28T14:24:53.244336-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.473665-08:00"
   },
   "CFE-0201-ADSAN-0004-2025": {
     "numero": "CFE-0201-ADSAN-0004-2025",
@@ -2985,7 +2985,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NEZCO SA DE CV,",
     "monto_adjudicado": "$1,810,390.87",
-    "ultima_lectura": "2026-11-28T14:24:52.838098-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.103361-08:00"
   },
   "CFE-0301-CSSAN-0030-2025": {
     "numero": "CFE-0301-CSSAN-0030-2025",
@@ -2994,7 +2994,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INARK CONSTRUCTORA S DE RL DE CV,",
     "monto_adjudicado": "$203,071.02",
-    "ultima_lectura": "2026-11-28T14:24:52.879827-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.141479-08:00"
   },
   "CFE-0101-ADAAN-0005-2025": {
     "numero": "CFE-0101-ADAAN-0005-2025",
@@ -3003,7 +3003,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "LUCIA EDITH RAMIREZ VALENZUELA,",
     "monto_adjudicado": "$473,990.00",
-    "ultima_lectura": "2026-11-28T14:24:52.922145-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.180360-08:00"
   },
   "CFE-0101-ADCON-0021-2025": {
     "numero": "CFE-0101-ADCON-0021-2025",
@@ -3012,7 +3012,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MARTIN MAGDALENO ALONSO BARRERA,",
     "monto_adjudicado": "$588,824.53",
-    "ultima_lectura": "2026-11-28T14:24:52.964310-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.217525-08:00"
   },
   "CFE-0201-ADSAN-0003-2025": {
     "numero": "CFE-0201-ADSAN-0003-2025",
@@ -3021,7 +3021,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$1,511,800.00",
-    "ultima_lectura": "2026-11-28T14:24:53.004663-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.254518-08:00"
   },
   "CFE-0201-ADSAN-0002-2025": {
     "numero": "CFE-0201-ADSAN-0002-2025",
@@ -3030,7 +3030,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$740,000.00",
-    "ultima_lectura": "2026-11-28T14:24:53.045058-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.292022-08:00"
   },
   "CFE-0028-ADSAN-0001-2025": {
     "numero": "CFE-0028-ADSAN-0001-2025",
@@ -3039,7 +3039,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GARCIA ALCOCER ABOGADOS SC,",
     "monto_adjudicado": "$3,165,961.00",
-    "ultima_lectura": "2026-11-28T14:24:53.086081-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.328503-08:00"
   },
   "CFE-0614-CSSAN-0033-2025": {
     "numero": "CFE-0614-CSSAN-0033-2025",
@@ -3048,7 +3048,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:53.126472-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.365376-08:00"
   },
   "CFE-0101-CSSAN-0038-2025": {
     "numero": "CFE-0101-CSSAN-0038-2025",
@@ -3057,7 +3057,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERVICIOS Y FORMAS GRAFICAS SA DE CV,",
     "monto_adjudicado": "$1,721,802.44",
-    "ultima_lectura": "2026-11-28T14:24:53.165860-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.401599-08:00"
   },
   "CFE-0201-ADSAN-0001-2025": {
     "numero": "CFE-0201-ADSAN-0001-2025",
@@ -3066,7 +3066,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$2,678,880.00",
-    "ultima_lectura": "2026-11-28T14:24:53.205185-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.437956-08:00"
   },
   "CFE-0101-ADSAN-0009-2025": {
     "numero": "CFE-0101-ADSAN-0009-2025",
@@ -3075,7 +3075,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JESUS ARIEL PRIETO ORDOÑEZ,",
     "monto_adjudicado": "$200,094.06",
-    "ultima_lectura": "2026-11-28T14:24:52.798521-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.067305-08:00"
   },
   "CFE-0201-ADSAN-0005-2025": {
     "numero": "CFE-0201-ADSAN-0005-2025",
@@ -3084,7 +3084,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "OSCAR ALEJANDRO VAZQUEZ ARIAS,",
     "monto_adjudicado": "$408,845.83",
-    "ultima_lectura": "2026-11-28T14:24:52.639685-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.884388-08:00"
   },
   "CFE-0101-CSSAN-0040-2025": {
     "numero": "CFE-0101-CSSAN-0040-2025",
@@ -3093,7 +3093,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERMANTT SA DE CV,",
     "monto_adjudicado": "$2,320,000.00",
-    "ultima_lectura": "2026-11-28T14:24:52.679759-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.921528-08:00"
   },
   "CFE-0101-ADSAN-0008-2025": {
     "numero": "CFE-0101-ADSAN-0008-2025",
@@ -3102,7 +3102,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JESUS ARIEL PRIETO ORDOÑEZ,",
     "monto_adjudicado": "$357,749.96",
-    "ultima_lectura": "2026-11-28T14:24:52.720268-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.960053-08:00"
   },
   "CFE-0201-ADAAN-0004-2025": {
     "numero": "CFE-0201-ADAAN-0004-2025",
@@ -3111,7 +3111,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IMPREGNACIONES ESPECIALES SA DE CV,",
     "monto_adjudicado": "$1,439,130.00",
-    "ultima_lectura": "2026-11-28T14:24:52.759165-08:00"
+    "ultima_lectura": "2026-11-28T16:18:34.008542-08:00"
   },
   "CFE-0201-ADSAN-0007-2025": {
     "numero": "CFE-0201-ADSAN-0007-2025",
@@ -3120,7 +3120,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:52.441256-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.699357-08:00"
   },
   "CFE-0101-CSAAA-0015-2025": {
     "numero": "CFE-0101-CSAAA-0015-2025",
@@ -3129,7 +3129,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RTE DE MEXICO SA DE CV,",
     "monto_adjudicado": "$768,275.83",
-    "ultima_lectura": "2026-11-28T14:24:52.480903-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.736223-08:00"
   },
   "CFE-0201-ADSAN-0006-2025": {
     "numero": "CFE-0201-ADSAN-0006-2025",
@@ -3138,7 +3138,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NEZCO SA DE CV,",
     "monto_adjudicado": "$1,184,021.79",
-    "ultima_lectura": "2026-11-28T14:24:52.519965-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.773017-08:00"
   },
   "CFE-0101-CSSAN-0039-2025": {
     "numero": "CFE-0101-CSSAN-0039-2025",
@@ -3147,7 +3147,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:52.558932-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.811118-08:00"
   },
   "CFE-0101-CACON-0040-2025": {
     "numero": "CFE-0101-CACON-0040-2025",
@@ -3156,7 +3156,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRANCISCO COTA OLACHEA,",
     "monto_adjudicado": "$1,407,131.40",
-    "ultima_lectura": "2026-11-28T14:24:52.598760-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.847406-08:00"
   },
   "CFE-0604-ADABA-0001-2025": {
     "numero": "CFE-0604-ADABA-0001-2025",
@@ -3165,7 +3165,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "POWER ENGINEERING SERVICES AND SOLUTIONS SA DE CV,",
     "monto_adjudicado": "$2,211,120.00",
-    "ultima_lectura": "2026-11-28T14:24:52.359829-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.624677-08:00"
   },
   "CFE-0604-ADSAN-0004-2025": {
     "numero": "CFE-0604-ADSAN-0004-2025",
@@ -3174,7 +3174,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "POWER ENGINEERING SERVICES AND SOLUTIONS SA DE CV,",
     "monto_adjudicado": "$1,947,107.00",
-    "ultima_lectura": "2026-11-28T14:24:52.400331-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.661638-08:00"
   },
   "CFE-0201-ADSAN-0008-2025": {
     "numero": "CFE-0201-ADSAN-0008-2025",
@@ -3183,7 +3183,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SAME POTENCIA S DE RL DE CV,",
     "monto_adjudicado": "$711,298.19",
-    "ultima_lectura": "2026-11-28T14:24:52.318465-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.588142-08:00"
   },
   "CFE-0101-ADSAN-0010-2025": {
     "numero": "CFE-0101-ADSAN-0010-2025",
@@ -3192,7 +3192,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EDGAR ADRIAN MEDINA ZENDEJAS,FRALTA CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$1,500,000.00",
-    "ultima_lectura": "2026-11-28T14:24:52.279016-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.551906-08:00"
   },
   "CFE-0101-ADCON-0022-2025": {
     "numero": "CFE-0101-ADCON-0022-2025",
@@ -3201,7 +3201,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INGENIERIA ROJO S DE RL DE CV,",
     "monto_adjudicado": "$389,852.30",
-    "ultima_lectura": "2026-11-28T14:24:52.240598-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.513027-08:00"
   },
   "CFE-0201-CSSAN-0010-2025": {
     "numero": "CFE-0201-CSSAN-0010-2025",
@@ -3210,7 +3210,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NODO INGENIERIA SA DE CV,OSCAR ALEJANDRO VAZQUEZ ARIAS,",
     "monto_adjudicado": "$4,118,340.00",
-    "ultima_lectura": "2026-11-28T14:24:52.162801-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.439660-08:00"
   },
   "CFE-0201-CSAAN-0011-2025": {
     "numero": "CFE-0201-CSAAN-0011-2025",
@@ -3219,7 +3219,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRENCH CHIC SA DE CV,",
     "monto_adjudicado": "$5,543,764.00",
-    "ultima_lectura": "2026-11-28T14:24:52.201032-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.476341-08:00"
   },
   "CFE-0201-CSAAN-0013-2025": {
     "numero": "CFE-0201-CSAAN-0013-2025",
@@ -3228,7 +3228,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:52.045928-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.329774-08:00"
   },
   "CFE-0201-CSAAN-0010-2025": {
     "numero": "CFE-0201-CSAAN-0010-2025",
@@ -3237,7 +3237,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FENIGIA ZEFER SA DE CV,",
     "monto_adjudicado": "$671,865.00",
-    "ultima_lectura": "2026-11-28T14:24:52.084746-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.365619-08:00"
   },
   "CFE-0201-CSAAN-0012-2025": {
     "numero": "CFE-0201-CSAAN-0012-2025",
@@ -3246,7 +3246,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:52.123312-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.401983-08:00"
   },
   "CFE-0201-CSAAA-0005-2025": {
     "numero": "CFE-0201-CSAAA-0005-2025",
@@ -3255,7 +3255,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:51.965712-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.255794-08:00"
   },
   "CFE-0614-CSSAN-0034-2025": {
     "numero": "CFE-0614-CSSAN-0034-2025",
@@ -3264,7 +3264,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:24:52.006935-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.292135-08:00"
   },
   "CFE-0604-CSAAN-0018-2025": {
     "numero": "CFE-0604-CSAAN-0018-2025",
@@ -3273,7 +3273,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "CADECO SA DE CV,CONSTRUCTORA INNOVADORA DEL NOROESTE SA DE CV,CORPORATIVO INDUSTRIAL GSEGOLD SA DE CV,INOX VER SA DE CV,RAYHSA VALLEJO SA DE CV,SERGO EQUIPOS Y HERRAMIENTAS SA DE CV,TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,ZURIVE INDUSTRIAL DE MEXICO SA DE CV,",
     "monto_adjudicado": "$1,866,206.00",
-    "ultima_lectura": "2026-11-28T14:24:51.925897-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.218807-08:00"
   },
   "CFE-0604-CSSAN-0040-2025": {
     "numero": "CFE-0604-CSSAN-0040-2025",
@@ -3282,7 +3282,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "BUCEO INDUSTRIAL BAJA S DE RL DE CV,",
     "monto_adjudicado": "$2,544,112.10",
-    "ultima_lectura": "2026-11-28T14:24:51.882434-08:00"
+    "ultima_lectura": "2026-11-28T16:18:33.173577-08:00"
   },
   "CFE-0101-CACON-0001-2026": {
     "numero": "CFE-0101-CACON-0001-2026",
@@ -7269,7 +7269,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MATILDE LOPEZ GONZALEZ,",
     "monto_adjudicado": "$885,082.50",
-    "ultima_lectura": "2026-11-28T14:25:15.233178-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.607057-08:00"
   },
   "CFE-0301-CSSAN-0002-2025": {
     "numero": "CFE-0301-CSSAN-0002-2025",
@@ -7278,7 +7278,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:15.285529-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.643396-08:00"
   },
   "CFE-0604-CSSAN-0006-2025": {
     "numero": "CFE-0604-CSSAN-0006-2025",
@@ -7287,7 +7287,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RAMON REGALADO CASTORENA,",
     "monto_adjudicado": "$1,876,251.90",
-    "ultima_lectura": "2026-11-28T14:25:15.338676-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.679469-08:00"
   },
   "CFE-0614-CSSAN-0017-2025": {
     "numero": "CFE-0614-CSSAN-0017-2025",
@@ -7296,7 +7296,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FYSI DEL NOROESTE SAS DE CV,",
     "monto_adjudicado": "$339,526.42",
-    "ultima_lectura": "2026-11-28T14:25:15.389993-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.715524-08:00"
   },
   "CFE-0101-CSSAN-0007-2025": {
     "numero": "CFE-0101-CSSAN-0007-2025",
@@ -7305,7 +7305,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "IRIS SUSANA IBARRA BIBIANO,",
     "monto_adjudicado": "$1,230,000.00",
-    "ultima_lectura": "2026-11-28T14:25:15.436297-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.752066-08:00"
   },
   "CFE-0614-CSSAN-0013-2025": {
     "numero": "CFE-0614-CSSAN-0013-2025",
@@ -7314,7 +7314,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "YOLANDA DELGADILLO MATEO,",
     "monto_adjudicado": "$643,500.00",
-    "ultima_lectura": "2026-11-28T14:25:15.486143-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.790712-08:00"
   },
   "CFE-0301-CSSAN-0001-2025": {
     "numero": "CFE-0301-CSSAN-0001-2025",
@@ -7323,7 +7323,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ADMINISTRADORA DEL COLORADO S DE RL DE CV,ENERGETICOS EN RED ELECTRONICA SA DE CV,",
     "monto_adjudicado": "$1,514,416.50",
-    "ultima_lectura": "2026-11-28T14:25:15.531234-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.827048-08:00"
   },
   "CFE-0201-ADAAN-0001-2025": {
     "numero": "CFE-0201-ADAAN-0001-2025",
@@ -7332,7 +7332,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$399,370.00",
-    "ultima_lectura": "2026-11-28T14:25:15.598310-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.863041-08:00"
   },
   "CFE-0614-CSSAN-0016-2025": {
     "numero": "CFE-0614-CSSAN-0016-2025",
@@ -7341,7 +7341,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MEXUS GRUAS DE MEXICO S DE RL DE CV,",
     "monto_adjudicado": "$1,752,743.18",
-    "ultima_lectura": "2026-11-28T14:25:15.640018-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.899211-08:00"
   },
   "CFE-0614-CSSAN-0015-2025": {
     "numero": "CFE-0614-CSSAN-0015-2025",
@@ -7350,7 +7350,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DUAL TALLERES METAL MECANICA SA DE CV,",
     "monto_adjudicado": "$1,503,484.88",
-    "ultima_lectura": "2026-11-28T14:25:15.682906-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.935540-08:00"
   },
   "CFE-0614-CSAAA-0005-2025": {
     "numero": "CFE-0614-CSAAA-0005-2025",
@@ -7359,7 +7359,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "VIMA SUMINISTROS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$334,893.92",
-    "ultima_lectura": "2026-11-28T14:25:15.724854-08:00"
+    "ultima_lectura": "2026-11-28T16:18:53.971800-08:00"
   },
   "CFE-0614-CSAAA-0004-2025": {
     "numero": "CFE-0614-CSAAA-0004-2025",
@@ -7368,7 +7368,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ROGELIO ANTONIO BERBER SEPULVEDA,CONTROLES INDUSTRIALES Y ANALITICOS SA DE CV,PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$1,263,313.44",
-    "ultima_lectura": "2026-11-28T14:25:15.764884-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.007526-08:00"
   },
   "CFE-0614-CSSAN-0014-2025": {
     "numero": "CFE-0614-CSSAN-0014-2025",
@@ -7377,7 +7377,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FYSI DEL NOROESTE SAS DE CV,",
     "monto_adjudicado": "$726,750.00",
-    "ultima_lectura": "2026-11-28T14:25:15.810990-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.043467-08:00"
   },
   "CFE-0604-CSAAA-0003-2025": {
     "numero": "CFE-0604-CSAAA-0003-2025",
@@ -7386,7 +7386,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$289,839.12",
-    "ultima_lectura": "2026-11-28T14:25:15.855331-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.079023-08:00"
   },
   "CFE-0604-CSSAN-0005-2025": {
     "numero": "CFE-0604-CSSAN-0005-2025",
@@ -7395,7 +7395,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "AUTOSERVICIO CORDOVA SA DE CV,",
     "monto_adjudicado": "$829,350.00",
-    "ultima_lectura": "2026-11-28T14:25:15.897649-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.114983-08:00"
   },
   "CFE-0614-CSSAN-0012-2025": {
     "numero": "CFE-0614-CSSAN-0012-2025",
@@ -7404,7 +7404,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MIGUEL ANGEL RENTERIA FLORES,",
     "monto_adjudicado": "$1,316,520.00",
-    "ultima_lectura": "2026-11-28T14:25:15.943734-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.150830-08:00"
   },
   "CFE-0201-CSAAA-0001-2025": {
     "numero": "CFE-0201-CSAAA-0001-2025",
@@ -7413,7 +7413,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:15.988805-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.187303-08:00"
   },
   "CFE-0614-CSSAN-0011-2025": {
     "numero": "CFE-0614-CSSAN-0011-2025",
@@ -7422,7 +7422,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FREDY ORTEGA PEREZ,",
     "monto_adjudicado": "$298,067.00",
-    "ultima_lectura": "2026-11-28T14:25:16.033932-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.223360-08:00"
   },
   "CFE-0301-CSAAN-0001-2025": {
     "numero": "CFE-0301-CSAAN-0001-2025",
@@ -7431,7 +7431,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DISTRIBUIDORA SAJOR SA DE CV,",
     "monto_adjudicado": "$613,750.00",
-    "ultima_lectura": "2026-11-28T14:25:16.086697-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.259610-08:00"
   },
   "CFE-0604-CSAAN-0004-2025": {
     "numero": "CFE-0604-CSAAN-0004-2025",
@@ -7440,7 +7440,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RENDON HERNANDEZ SERVICIOS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$655,640.00",
-    "ultima_lectura": "2026-11-28T14:25:16.142896-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.295917-08:00"
   },
   "CFE-0614-CSSAN-0010-2025": {
     "numero": "CFE-0614-CSSAN-0010-2025",
@@ -7449,7 +7449,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:16.188580-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.332609-08:00"
   },
   "CFE-0101-CACON-0006-2025": {
     "numero": "CFE-0101-CACON-0006-2025",
@@ -7458,7 +7458,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "OMAR MONTIEL BONILLA,",
     "monto_adjudicado": "$2,515,199.76",
-    "ultima_lectura": "2026-11-28T14:25:16.231428-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.371803-08:00"
   },
   "CFE-0604-CSSAN-0004-2025": {
     "numero": "CFE-0604-CSSAN-0004-2025",
@@ -7467,7 +7467,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NORBERTO TORRES VEA,",
     "monto_adjudicado": "$1,854,400.00",
-    "ultima_lectura": "2026-11-28T14:25:16.272778-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.407906-08:00"
   },
   "CFE-0604-CSABN-0002-2025": {
     "numero": "CFE-0604-CSABN-0002-2025",
@@ -7476,7 +7476,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "OLGA LORENA PADILLA GALVAN,",
     "monto_adjudicado": "$1,777,500.00",
-    "ultima_lectura": "2026-11-28T14:25:16.315784-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.443658-08:00"
   },
   "CFE-0614-CSSAN-0009-2025": {
     "numero": "CFE-0614-CSSAN-0009-2025",
@@ -7485,7 +7485,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MIGUEL ANGEL RENTERIA FLORES,",
     "monto_adjudicado": "$883,000.00",
-    "ultima_lectura": "2026-11-28T14:25:16.362517-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.479715-08:00"
   },
   "CFE-0101-CACON-0005-2025": {
     "numero": "CFE-0101-CACON-0005-2025",
@@ -7494,7 +7494,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRANCISCO COTA OLACHEA,",
     "monto_adjudicado": "$3,553,598.45",
-    "ultima_lectura": "2026-11-28T14:25:16.411246-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.515750-08:00"
   },
   "CFE-0101-CSSAN-0006-2025": {
     "numero": "CFE-0101-CSSAN-0006-2025",
@@ -7503,7 +7503,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GENERAL MOTORS DE MEXICO S DE RL DE CV,",
     "monto_adjudicado": "$5,478,387.20",
-    "ultima_lectura": "2026-11-28T14:25:16.458042-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.552057-08:00"
   },
   "CFE-0051-CSSAN-0001-2025": {
     "numero": "CFE-0051-CSSAN-0001-2025",
@@ -7512,7 +7512,7 @@
     "estado": "Cancelado",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:16.505162-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.588201-08:00"
   },
   "CFE-0614-CSAAA-0003-2025": {
     "numero": "CFE-0614-CSAAA-0003-2025",
@@ -7521,7 +7521,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FERNANDO BERNAL CUEVAS,CLAVOS DE MEXICALI S DE RL DE CV,TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,GRUPO FERRETERIA CALZADA SA DE CV,INTEGRADORA DE SERVICIOS Y ADQUISICIONES DE MEXICO SA DE CV,",
     "monto_adjudicado": "$508,767.22",
-    "ultima_lectura": "2026-11-28T14:25:16.550901-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.624719-08:00"
   },
   "CFE-0604-CSSAA-0001-2025": {
     "numero": "CFE-0604-CSSAA-0001-2025",
@@ -7530,7 +7530,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$1,311,349.67",
-    "ultima_lectura": "2026-11-28T14:25:16.595478-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.660693-08:00"
   },
   "CFE-0101-CACON-0004-2025": {
     "numero": "CFE-0101-CACON-0004-2025",
@@ -7539,7 +7539,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MA. DEL SOCORRO LOZANO AGUILAR,",
     "monto_adjudicado": "$4,410,019.11",
-    "ultima_lectura": "2026-11-28T14:25:16.637774-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.696919-08:00"
   },
   "CFE-0614-CSAAA-0002-2025": {
     "numero": "CFE-0614-CSAAA-0002-2025",
@@ -7548,7 +7548,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FILTRACION INDUSTRIAL ESPECIALIZADA SA DE CV,CARFOX INDUSTRIAL SA DE CV,PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$1,289,252.12",
-    "ultima_lectura": "2026-11-28T14:25:16.680672-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.732863-08:00"
   },
   "CFE-0604-CSAAN-0003-2025": {
     "numero": "CFE-0604-CSAAN-0003-2025",
@@ -7557,7 +7557,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERGO EQUIPOS Y HERRAMIENTAS SA DE CV,TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$360,702.40",
-    "ultima_lectura": "2026-11-28T14:25:16.721494-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.768806-08:00"
   },
   "CFE-0614-CSAAA-0001-2025": {
     "numero": "CFE-0614-CSAAA-0001-2025",
@@ -7566,7 +7566,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DURPLATE S DE RL DE CV,",
     "monto_adjudicado": "$1,000,090.53",
-    "ultima_lectura": "2026-11-28T14:25:16.761026-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.803621-08:00"
   },
   "CFE-0614-CSSAN-0008-2025": {
     "numero": "CFE-0614-CSSAN-0008-2025",
@@ -7575,7 +7575,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:16.801948-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.839263-08:00"
   },
   "CFE-0614-CSSAN-0005-2025": {
     "numero": "CFE-0614-CSSAN-0005-2025",
@@ -7584,7 +7584,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MIGUEL ANGEL RENTERIA FLORES,INDUSTRIAL MECANICA H SA DE CV,",
     "monto_adjudicado": "$1,740,530.85",
-    "ultima_lectura": "2026-11-28T14:25:16.845626-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.874451-08:00"
   },
   "CFE-0614-CSSAN-0007-2025": {
     "numero": "CFE-0614-CSSAN-0007-2025",
@@ -7593,7 +7593,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "YOLANDA DELGADILLO MATEO,",
     "monto_adjudicado": "$257,400.00",
-    "ultima_lectura": "2026-11-28T14:25:16.886606-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.911604-08:00"
   },
   "CFE-0614-CSSAN-0006-2025": {
     "numero": "CFE-0614-CSSAN-0006-2025",
@@ -7602,7 +7602,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:16.927718-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.948378-08:00"
   },
   "CFE-0614-CSSAN-0004-2025": {
     "numero": "CFE-0614-CSSAN-0004-2025",
@@ -7611,7 +7611,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:16.968215-08:00"
+    "ultima_lectura": "2026-11-28T16:18:54.985085-08:00"
   },
   "CFE-0101-CSSAN-0005-2025": {
     "numero": "CFE-0101-CSSAN-0005-2025",
@@ -7620,7 +7620,7 @@
     "estado": "Contrato Sin Formalizar",
     "adjudicado_a": "EDIFICACION Y DISEÑO CONVENCIONAL S DE RL DE CV,",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:17.008851-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.021580-08:00"
   },
   "CFE-0614-CSSAN-0003-2025": {
     "numero": "CFE-0614-CSSAN-0003-2025",
@@ -7629,7 +7629,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:17.050359-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.058085-08:00"
   },
   "CFE-0604-CSSAN-0003-2025": {
     "numero": "CFE-0604-CSSAN-0003-2025",
@@ -7638,7 +7638,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NORBERTO TORRES VEA,",
     "monto_adjudicado": "$1,344,000.00",
-    "ultima_lectura": "2026-11-28T14:25:17.097715-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.094265-08:00"
   },
   "CFE-0614-CSSAN-0002-2025": {
     "numero": "CFE-0614-CSSAN-0002-2025",
@@ -7647,7 +7647,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:17.140897-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.130925-08:00"
   },
   "CFE-0101-CSSAN-0004-2025": {
     "numero": "CFE-0101-CSSAN-0004-2025",
@@ -7656,7 +7656,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "JESUS ARIEL PRIETO ORDOÑEZ,",
     "monto_adjudicado": "$5,000,000.00",
-    "ultima_lectura": "2026-11-28T14:25:17.184811-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.167410-08:00"
   },
   "CFE-0614-CSAAN-0001-2025": {
     "numero": "CFE-0614-CSAAN-0001-2025",
@@ -7665,7 +7665,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERGO EQUIPOS Y HERRAMIENTAS SA DE CV,",
     "monto_adjudicado": "$81,428.64",
-    "ultima_lectura": "2026-11-28T14:25:17.229595-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.204001-08:00"
   },
   "CFE-0614-CSSAA-0001-2025": {
     "numero": "CFE-0614-CSSAA-0001-2025",
@@ -7674,7 +7674,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ELVIRA BETANCOURT ZAMORA,",
     "monto_adjudicado": "$880,704.00",
-    "ultima_lectura": "2026-11-28T14:25:17.276326-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.240469-08:00"
   },
   "CFE-0604-CSAAA-0002-2025": {
     "numero": "CFE-0604-CSAAA-0002-2025",
@@ -7683,7 +7683,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMERCIALIZADORA INDUSTRIAL HENZE SA DE CV,SEPAC INGENIERIA SA DE CV,",
     "monto_adjudicado": "$1,390,661.52",
-    "ultima_lectura": "2026-11-28T14:25:17.321823-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.277307-08:00"
   },
   "CFE-0604-CSSAN-0002-2025": {
     "numero": "CFE-0604-CSSAN-0002-2025",
@@ -7692,7 +7692,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "YURENY MONSERRAT FERREIRO AGUIRRE,",
     "monto_adjudicado": "$821,400.00",
-    "ultima_lectura": "2026-11-28T14:25:17.368177-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.313753-08:00"
   },
   "CFE-0101-CACON-0003-2025": {
     "numero": "CFE-0101-CACON-0003-2025",
@@ -7701,7 +7701,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "EL SAUZ CONSTRUCCIONES SA DE CV,",
     "monto_adjudicado": "$1,999,820.79",
-    "ultima_lectura": "2026-11-28T14:25:17.417639-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.350238-08:00"
   },
   "CFE-0101-CSSAN-0003-2025": {
     "numero": "CFE-0101-CSSAN-0003-2025",
@@ -7710,7 +7710,7 @@
     "estado": "Cancelado",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:17.460466-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.387484-08:00"
   },
   "CFE-0604-CSABN-0001-2025": {
     "numero": "CFE-0604-CSABN-0001-2025",
@@ -7719,7 +7719,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GRUAS MANIOBRAS Y MONTAJES SEH ESPECIALIZADOS SA DE CV,OLGA LORENA PADILLA GALVAN,",
     "monto_adjudicado": "$1,670,400.00",
-    "ultima_lectura": "2026-11-28T14:25:17.502002-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.424271-08:00"
   },
   "CFE-0614-CSSAN-0001-2025": {
     "numero": "CFE-0614-CSSAN-0001-2025",
@@ -7728,7 +7728,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "UNIDADES DE INSPECCION G+10 SA DE CV,",
     "monto_adjudicado": "$1,411,350.00",
-    "ultima_lectura": "2026-11-28T14:25:17.545118-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.461084-08:00"
   },
   "CFE-0604-CSAAN-0002-2025": {
     "numero": "CFE-0604-CSAAN-0002-2025",
@@ -7737,7 +7737,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "RICO PROMOSTAR SA DE CV,",
     "monto_adjudicado": "$400,512.00",
-    "ultima_lectura": "2026-11-28T14:25:17.597557-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.497904-08:00"
   },
   "CFE-0604-CSAAN-0001-2025": {
     "numero": "CFE-0604-CSAAN-0001-2025",
@@ -7746,7 +7746,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMERCIALIZADORA DE SERVICIOS INDUSTRIALES Y SUMINISTROS FH SA D,FORTIS ALLOY MEXICO SA DE CV,INOX VER SA DE CV,NIKSERVI SA DE CV,P&R INDUSTRIAL S DE RL DE CV,",
     "monto_adjudicado": "$717,168.07",
-    "ultima_lectura": "2026-11-28T14:25:17.649723-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.534555-08:00"
   },
   "CFE-0604-CSAAA-0001-2025": {
     "numero": "CFE-0604-CSAAA-0001-2025",
@@ -7755,7 +7755,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DISTRIBUIDORA QUIMICA DE SONORA SA DE CV,INSUMOS A LA INDUSTRIA QUIMICA SA DE CV,QUIMICA INDUSTRIAL DEL NORTE SA DE CV,",
     "monto_adjudicado": "$1,110,234.80",
-    "ultima_lectura": "2026-11-28T14:25:17.694801-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.571180-08:00"
   },
   "CFE-0604-CSSAN-0001-2025": {
     "numero": "CFE-0604-CSSAN-0001-2025",
@@ -7764,7 +7764,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:17.737662-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.607596-08:00"
   },
   "CFE-0101-CSAAN-0002-2025": {
     "numero": "CFE-0101-CSAAN-0002-2025",
@@ -7773,7 +7773,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "COMPAÑIA NACIONAL DE HERRAJES ELECTRICOS SA DE CV,INDUSTRIAL PERMONT SA DE CV,",
     "monto_adjudicado": "$1,453,166.00",
-    "ultima_lectura": "2026-11-28T14:25:17.780177-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.643721-08:00"
   },
   "CFE-0101-CSAAN-0001-2025": {
     "numero": "CFE-0101-CSAAN-0001-2025",
@@ -7782,7 +7782,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:17.827619-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.685578-08:00"
   },
   "CFE-0101-CSSAN-0002-2025": {
     "numero": "CFE-0101-CSSAN-0002-2025",
@@ -7791,7 +7791,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FRIENDLY GREEN SAS,GEORGOS CONSTRUCTORA SA DE CV,",
     "monto_adjudicado": "$2,192,616.30",
-    "ultima_lectura": "2026-11-28T14:25:17.871708-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.722514-08:00"
   },
   "CFE-0101-CSSAN-0001-2025": {
     "numero": "CFE-0101-CSSAN-0001-2025",
@@ -7800,7 +7800,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "FABRICA DE TRANSFORMADORES BUVE SA DE CV,",
     "monto_adjudicado": "$1,038,038.17",
-    "ultima_lectura": "2026-11-28T14:25:17.915772-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.760370-08:00"
   },
   "CFE-0101-CACON-0002-2025": {
     "numero": "CFE-0101-CACON-0002-2025",
@@ -7809,7 +7809,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "NORESA OIL SERVICE SA DE CV,",
     "monto_adjudicado": "$9,689,129.64",
-    "ultima_lectura": "2026-11-28T14:25:17.966002-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.798455-08:00"
   },
   "CFE-0101-CACON-0001-2025": {
     "numero": "CFE-0101-CACON-0001-2025",
@@ -7818,7 +7818,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "MA. DEL SOCORRO LOZANO AGUILAR,",
     "monto_adjudicado": "$394,852.15",
-    "ultima_lectura": "2026-11-28T14:25:18.037543-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.836239-08:00"
   },
   "CFE-0614-CSAAA-0025-2024": {
     "numero": "CFE-0614-CSAAA-0025-2024",
@@ -7827,7 +7827,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:18.081910-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.873201-08:00"
   },
   "CFE-0614-CSAAN-0023-2024": {
     "numero": "CFE-0614-CSAAN-0023-2024",
@@ -7836,7 +7836,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DANIA ABIGAIL MONTES DIAZ,BOGA DE OCCIDENTE SA DE CV,DAFNE VARGAS DIAZ,",
     "monto_adjudicado": "$658,674.58",
-    "ultima_lectura": "2026-11-28T14:25:18.131150-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.909823-08:00"
   },
   "CFE-0614-CSAAN-0022-2024": {
     "numero": "CFE-0614-CSAAN-0022-2024",
@@ -7845,7 +7845,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "BOGA DE OCCIDENTE SA DE CV,SERVICIOS E INSUMOS SYM DE MEXICO SA DE CV,TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,DAFNE VARGAS DIAZ,ELECTRICAL CONSULTING AND SERVICIES SAMA S DE RL DE CV,",
     "monto_adjudicado": "$991,168.02",
-    "ultima_lectura": "2026-11-28T14:25:18.184114-08:00"
+    "ultima_lectura": "2026-11-28T16:18:55.966702-08:00"
   },
   "CFE-0614-CSAAA-0024-2024": {
     "numero": "CFE-0614-CSAAA-0024-2024",
@@ -7854,7 +7854,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$1,772,573.83",
-    "ultima_lectura": "2026-11-28T14:25:18.236775-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.003651-08:00"
   },
   "CFE-0614-CSAAN-0020-2024": {
     "numero": "CFE-0614-CSAAN-0020-2024",
@@ -7863,7 +7863,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ELASTOCONTROL SA DE CV,",
     "monto_adjudicado": "$131,500.00",
-    "ultima_lectura": "2026-11-28T14:25:18.279122-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.040081-08:00"
   },
   "CFE-0614-CSAAN-0021-2024": {
     "numero": "CFE-0614-CSAAN-0021-2024",
@@ -7872,7 +7872,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "GENERAL PAINT SA DE CV,MACO SA,CHAMPION COAT, PINTURAS Y RECUBRIMIENTOS SA DE CV,",
     "monto_adjudicado": "$581,223.12",
-    "ultima_lectura": "2026-11-28T14:25:18.320393-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.076586-08:00"
   },
   "CFE-0614-CSAAA-0022-2024": {
     "numero": "CFE-0614-CSAAA-0022-2024",
@@ -7881,7 +7881,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$533,822.36",
-    "ultima_lectura": "2026-11-28T14:25:18.364318-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.115430-08:00"
   },
   "CFE-0614-CSSAN-0029-2024": {
     "numero": "CFE-0614-CSSAN-0029-2024",
@@ -7890,7 +7890,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "SERVICIOS INDUSTRIALES HIGIENICOS DEL BAJIO SA DE CV,",
     "monto_adjudicado": "$450,571.40",
-    "ultima_lectura": "2026-11-28T14:25:18.408382-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.152904-08:00"
   },
   "CFE-0614-CSAAA-0023-2024": {
     "numero": "CFE-0614-CSAAA-0023-2024",
@@ -7899,7 +7899,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROCESS FACTOR MEXICO SA DE CV,",
     "monto_adjudicado": "$176,210.00",
-    "ultima_lectura": "2026-11-28T14:25:18.450862-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.189560-08:00"
   },
   "CFE-0101-CSSAN-0059-2024": {
     "numero": "CFE-0101-CSSAN-0059-2024",
@@ -7908,7 +7908,7 @@
     "estado": "Desierto",
     "adjudicado_a": "",
     "monto_adjudicado": "$0.00",
-    "ultima_lectura": "2026-11-28T14:25:18.498678-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.226195-08:00"
   },
   "CFE-0614-CSAAN-0018-2024": {
     "numero": "CFE-0614-CSAAN-0018-2024",
@@ -7917,7 +7917,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "INTEGRADORA DE SERVICIOS Y ADQUISICIONES DE MEXICO SA DE CV,TECNOLOGIA MATERIALES Y EQUIPOS INDUSTRIALES SA DE CV,",
     "monto_adjudicado": "$199,300.70",
-    "ultima_lectura": "2026-11-28T14:25:18.547041-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.262903-08:00"
   },
   "CFE-0614-CSAAN-0019-2024": {
     "numero": "CFE-0614-CSAAN-0019-2024",
@@ -7926,7 +7926,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "ZURIVE INDUSTRIAL DE MEXICO SA DE CV,AEE MARINE SERVICES SA DE CV,DAFNE VARGAS DIAZ,SERGO EQUIPOS Y HERRAMIENTAS SA DE CV,",
     "monto_adjudicado": "$540,950.77",
-    "ultima_lectura": "2026-11-28T14:25:18.591162-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.299819-08:00"
   },
   "CFE-0614-CSSAN-0028-2024": {
     "numero": "CFE-0614-CSSAN-0028-2024",
@@ -7935,7 +7935,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "DP3 MEXICALI SA DE CV,",
     "monto_adjudicado": "$143,124.56",
-    "ultima_lectura": "2026-11-28T14:25:18.634825-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.336549-08:00"
   },
   "CFE-0604-CSAAA-0029-2024": {
     "numero": "CFE-0604-CSAAA-0029-2024",
@@ -7944,7 +7944,7 @@
     "estado": "Adjudicado",
     "adjudicado_a": "PROVEEDORES INDUSTRIALES DE EQUIPOS Y REFACCIONES UNIVERSALES SA,",
     "monto_adjudicado": "$712,511.36",
-    "ultima_lectura": "2026-11-28T14:25:18.677476-08:00"
+    "ultima_lectura": "2026-11-28T16:18:56.372869-08:00"
   },
   "CFE-0604-CSAAN-0030-2024": {
     "numero": "CFE-0604-CSAAN-0030-2024",

@@ -108,7 +108,7 @@ async def dump_page_diagnostics(page):
             print(f"[DIAG] Frame {idx} selects={await frame.locator('select').count()} buttons={await frame.locator('button').count()} inputs={await frame.locator('input').count()}")
             body = norm((await frame.locator('body').inner_text())[:4000])
             print(f"[DIAG] Frame {idx} body: {body[:2000]}")
-            controls = await frame.locator("select, input, button, [role='combobox'], [role='listbox']").evaluate_all("els => els.slice(0,80).map(e => ({tag:e.tagName, id:e.id, name:e.getAttribute('name'), type:e.getAttribute('type'), role:e.getAttribute('role'), aria:e.getAttribute('aria-label'), placeholder:e.getAttribute('placeholder'), text:(e.innerText||e.value||'').slice(0,120)}))")
+            controls = await frame.locator("select, input, button, [role='combobox'], [role='listbox']").evaluate_all("els => els.slice(0,80).map(e => ({tag:e.tagName, id:e.id, name:e.getAttribute('name'), type:e.getAttribute('type'), role:e.getAttribute('role'), aria:e.getAttribute('aria-label'), placeholder:e.getAttribute('placeholder'), text:(e.tagName==='INPUT'?'':(e.innerText||'')).slice(0,120)}))")
             print(f"[DIAG] Frame {idx} controls: {json.dumps(controls, ensure_ascii=False)}")
         except Exception as exc:
             print(f"[DIAG] Error inspeccionando frame {idx}: {exc}")
@@ -229,9 +229,20 @@ async def wait_for_cfe_overlay(page, timeout_ms=45000):
                 notice = " ".join(await dialog.locator(
                     "h2, p, .swal2-title, .swal2-html-container, .swal2-content"
                 ).all_inner_texts()).split()
-                notice = " ".join(notice)[:500]
+                notice = " ".join(notice)
                 if not notice:
-                    notice = " ".join((await dialog.inner_text(timeout=1000)).split())[:500]
+                    notice = " ".join((await dialog.inner_text(timeout=1000)).split())
+                notice_full = norm(notice)
+                title = norm(await dialog.locator("h2, .swal2-title").first.inner_text(timeout=1000)) if await dialog.locator("h2, .swal2-title").count() else ""
+                # Aviso observado en CFE: mantenimiento solo de firma electrónica,
+                # no de búsqueda pública. Se reconoce por título y alcance específicos.
+                signing_notice = (
+                    title.strip("¡! ") == "aviso de mantenimiento programado"
+                    and "servicios de firma electronica" in notice_full
+                    and "no sera posible cargar ofertas" in notice_full
+                    and "procesos que involucren firma electronica" in notice_full
+                )
+                notice = notice[:500]
                 if notice and notice != last_notice:
                     print(f"[DIAG] Aviso SweetAlert de CFE: {notice}")
                     last_notice = notice
@@ -242,14 +253,14 @@ async def wait_for_cfe_overlay(page, timeout_ms=45000):
                 ).count()
                 buttons = dialog.locator("button:visible")
                 button = buttons.first
-                if (info and notice and notice not in dismissed
+                if ((info or signing_notice) and notice and notice not in dismissed
                         and await buttons.count() == 1
                         and not await dialog.locator("input:visible, select:visible, textarea:visible, a:visible").count()
-                        and not any(term in norm(notice) for term in (
+                        and (signing_notice or not any(term in notice_full for term in (
                             "captcha", "verific", "condicion", "terminos", "acepta",
                             "autoriz", "acceso", "confirm", "error", "mantenimiento",
                             "no disponible", "intente", "sesion", "bloque", "restric"
-                        ))
+                        )))
                         and norm(await button.inner_text(timeout=1000)) in (
                             "ok", "aceptar", "cerrar", "entendido", "de acuerdo"
                         )):

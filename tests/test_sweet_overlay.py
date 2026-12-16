@@ -69,6 +69,29 @@ class OverlayTests(unittest.IsolatedAsyncioTestCase):
         await monitor.click_search(self.page)
         self.assertEqual(await self.page.evaluate("[dismissals, searches]"), [1, 1])
 
+    async def test_known_signing_maintenance_dismissed(self):
+        await self.page.evaluate("""() => {
+            const overlay = document.createElement('div');
+            overlay.className = 'sweet-overlay';
+            const dialog = document.createElement('div');
+            dialog.className = 'sweet-alert';
+            dialog.innerHTML = '<h2>¡Aviso de mantenimiento programado!</h2>' +
+                '<p>Se realizará una ventana de mantenimiento en los servicios de firma electrónica. Durante este periodo no será posible cargar ofertas ni realizar otros procesos que involucren firma electrónica.</p>' +
+                '<input style="display:none"><button style="display:none">Cancel</button><button>Aceptar</button>';
+            dialog.querySelector('button:last-child').onclick = () => {
+                window.dismissals++; dialog.remove(); overlay.remove();
+            };
+            document.body.append(overlay, dialog);
+        }""")
+        await monitor.click_search(self.page)
+        self.assertEqual(await self.page.evaluate("[dismissals, searches]"), [1, 1])
+
+    async def test_search_maintenance_not_dismissed(self):
+        await self.add_dialog("sa-icon sa-info", "Aviso de mantenimiento: consulta pública no disponible")
+        with self.assertRaises(monitor.CFEOverlayError):
+            await monitor.wait_for_cfe_overlay(self.page, timeout_ms=350)
+        self.assertEqual(await self.page.evaluate("[dismissals, searches]"), [0, 0])
+
     async def test_error_not_dismissed(self):
         await self.add_dialog("sa-icon sa-error", "Servicio no disponible")
         with self.assertRaisesRegex(monitor.CFEOverlayError, "Servicio no disponible"):

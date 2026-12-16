@@ -196,17 +196,118 @@ async def select_baja_california(page):
     raise RuntimeError("No se encontró el control actual de Entidad Federativa con Baja California")
 
 
+class CFEOverlayError(RuntimeError):
+    """Un aviso o capa modal de CFE impide continuar con seguridad."""
+
+
+OVERLAY_SELECTOR = ".sweet-overlay:visible, .swal2-container:visible"
+DIALOG_SELECTOR = ".sweet-alert:visible, .swal2-popup:visible"
+
+
+async def wait_for_cfe_overlay(page, timeout_ms=45000):
+    """Espera capas transitorias y cierra únicamente avisos informativos simples."""
+    deadline = time.monotonic() + timeout_ms / 1000
+    last_notice = ""
+    warned = False
+    dismissed = set()
+
+    while True:
+        blocked = False
+        for frame in page.frames:
+            overlays = frame.locator(OVERLAY_SELECTOR)
+            dialogs = frame.locator(DIALOG_SELECTOR)
+            if not (await overlays.count() or await dialogs.count()):
+                continue
+            blocked = True
+            if not warned:
+                print("[WARN] CFE presenta una capa SweetAlert; esperando que se libere.")
+                warned = True
+            if not await dialogs.count():
+                continue
+            dialog = dialogs.first
+            try:
+                notice = " ".join(await dialog.locator(
+                    "h2, p, .swal2-title, .swal2-html-container, .swal2-content"
+                ).all_inner_texts()).split()
+                notice = " ".join(notice)[:500]
+                if not notice:
+                    notice = " ".join((await dialog.inner_text(timeout=1000)).split())[:500]
+                if notice and notice != last_notice:
+                    print(f"[DIAG] Aviso SweetAlert de CFE: {notice}")
+                    last_notice = notice
+                # No aceptar confirmaciones, errores, captcha ni condiciones de acceso.
+                info = await dialog.locator(
+                    ".sa-icon.sa-info:visible, .sa-icon.sa-success:visible, "
+                    ".swal2-icon.swal2-info:visible, .swal2-icon.swal2-success:visible"
+                ).count()
+                buttons = dialog.locator("button:visible")
+                button = buttons.first
+                if (info and notice and notice not in dismissed
+                        and await buttons.count() == 1
+                        and not await dialog.locator("input:visible, select:visible, textarea:visible, a:visible").count()
+                        and not any(term in norm(notice) for term in (
+                            "captcha", "verific", "condicion", "terminos", "acepta",
+                            "autoriz", "acceso", "confirm", "error", "mantenimiento",
+                            "no disponible", "intente", "sesion", "bloque", "restric"
+                        ))
+                        and norm(await button.inner_text(timeout=1000)) in (
+                            "ok", "aceptar", "cerrar", "entendido", "de acuerdo"
+                        )):
+                    await button.click(timeout=2000)
+                    dismissed.add(notice)
+                    print("[INFO] Aviso informativo de CFE cerrado por su botón.")
+            except PlaywrightTimeoutError:
+                # El aviso puede desaparecer entre la inspección y el clic.
+                pass
+
+        if not blocked:
+            if warned:
+                print("[INFO] Capa SweetAlert liberada.")
+            return
+        if time.monotonic() >= deadline:
+            raise CFEOverlayError(
+                f"CFE mantiene una capa SweetAlert después de {timeout_ms / 1000:g} s. "
+                f"Aviso: {last_notice or 'sin texto visible'}"
+            )
+        await page.wait_for_timeout(250)
+
+
+async def click_search_button(page, button):
+    await wait_for_cfe_overlay(page)
+    try:
+        await button.click()
+    except PlaywrightTimeoutError as exc:
+        # La capa puede aparecer después de comprobar su visibilidad.
+        if not any(token in str(exc).lower() for token in ("sweet-overlay", "sweet-alert", "swal2-")):
+            raise
+        await wait_for_cfe_overlay(page)
+        try:
+            await button.click()
+        except PlaywrightTimeoutError as retry_exc:
+            if any(token in str(retry_exc).lower() for token in ("sweet-overlay", "sweet-alert", "swal2-")):
+                raise CFEOverlayError("SweetAlert volvió a interceptar el botón Buscar") from retry_exc
+            raise
+
+
 async def click_search(page):
+    await wait_for_cfe_overlay(page)
+    # Priorizar el identificador observado en CFE y no un botón de un diálogo.
+    for frame in page.frames:
+        btn = frame.locator("button#buscar:visible")
+        if await btn.count():
+            await click_search_button(page, btn.first)
+            print("[INFO] Botón de búsqueda: #buscar")
+            return
     for frame in page.frames:
         for text in ["Buscar", "Consultar", "Filtrar", "Aceptar"]:
             btn = frame.get_by_role("button", name=text, exact=False)
             if await btn.count():
-                await btn.first.click()
+                await click_search_button(page, btn.first)
                 print(f"[INFO] Botón de búsqueda: {text}")
                 return
         submit = frame.locator("input[type='submit'], button[type='submit']")
         if await submit.count():
-            await submit.first.click()
+            await click_search_button(page, submit.first)
             print("[INFO] Botón de búsqueda: submit")
             return
     raise RuntimeError("No se encontró el botón Buscar/Consultar")
@@ -291,7 +392,7 @@ async def go_next_page(page, current_table):
     return False
 
 
-async def scrape_listings():
+async def scrape_listings_once():
     results = {}
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
@@ -307,8 +408,16 @@ async def scrape_listings():
         except PlaywrightTimeoutError:
             print("[WARN] networkidle no se alcanzó; continúo con DOM cargado")
 
-        await select_baja_california(page)
-        await click_search(page)
+        try:
+            await wait_for_cfe_overlay(page)
+            await select_baja_california(page)
+            await click_search(page)
+        except CFEOverlayError:
+            try:
+                await dump_page_diagnostics(page)
+            except Exception as exc:
+                print(f"[DIAG] No se pudo completar el diagnóstico: {exc}")
+            raise
 
         table = await wait_for_results_table(page, 30000)
         if table is None:
@@ -332,6 +441,19 @@ async def scrape_listings():
     current_year_count = sum(1 for data in results.values() if is_current_year_procedure(data))
     print(f"[INFO] Scraping válido: {len(results)} procedimientos totales; {current_year_count} corresponden a {current_year()}.")
     return results
+
+
+async def scrape_listings():
+    # Cada intento crea un navegador/contexto nuevo. No se modifica el estado
+    # ni se envían alertas hasta que la lectura completa termina correctamente.
+    for attempt in range(1, 3):
+        try:
+            return await scrape_listings_once()
+        except CFEOverlayError as exc:
+            if attempt == 2:
+                raise
+            print(f"[WARN] Intento {attempt}/2 bloqueado: {exc}. Reintentando con contexto nuevo.")
+            await asyncio.sleep(3)
 
 
 def compare_and_alert(old, new):
